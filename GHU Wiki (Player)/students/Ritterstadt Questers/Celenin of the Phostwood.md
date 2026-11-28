@@ -95,27 +95,27 @@ During his first adventure, Celenin found a Dire Wolf pup. He has tamed it and i
 
 | Skill | Mod | Bonus | Proficient? |
 | :--- | :--- | :---: | :---: |
-| Acrobatics | DEX | +2 | |
+| Acrobatics | DEX | +2 |  |
 | Animal Handling | WIS | +2 | ✓ |
-| Arcana | INT | +0 | |
-| Athletics | STR | +6 | ✓ |
-| Deception | CHA | +5 | ✓ |
-| History | INT | +2 | ✓ |
+| Arcana | INT | +0 |  |
+| Athletics | STR | +4 |  |
+| Deception | CHA | +3 |  |
+| History | INT | +0 |  |
 | Insight | WIS | +2 | ✓ |
-| Intimidation | CHA | +3 | |
-| Investigation | INT | +0 | |
-| Medicine | WIS | +0 | |
-| Nature | INT | +0 | |
+| Intimidation | CHA | +3 |  |
+| Investigation | INT | +0 |  |
+| Medicine | WIS | +0 |  |
+| Nature | INT | +0 |  |
 | Perception | WIS | +2 | ✓ |
-| Performance | CHA | +5 | ✓ |
+| Performance | CHA | +3 |  |
 | Persuasion | CHA | +5 | ✓ |
-| Religion | INT | +0 | |
-| Sleight of Hand | DEX | +2 | |
-| Stealth | DEX | +2 ⚠️ | |
+| Religion | INT | +0 |  |
+| Sleight of Hand | DEX | +2 |  |
+| Stealth | DEX | +2 ⚠️ |  |
 | Survival | WIS | +2 | ✓ |
 
 *⚠️ Stealth at disadvantage from Chain Mail.*
-*Proficiencies drawn from Fighter, Courtier background, Cavalier Bonus Proficiency, and Half-Elf Skill Versatility.*
+*Proficiencies as on D&D Beyond (2026-11-28). One skill choice is still open on the sheet.*
 
 ### Proficiencies & Training
 

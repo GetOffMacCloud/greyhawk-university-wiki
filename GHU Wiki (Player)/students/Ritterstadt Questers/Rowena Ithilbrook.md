@@ -82,7 +82,7 @@ tags:
 
 | Passive Perception | Passive Investigation | Passive Insight |
 | :---: | :---: | :---: |
-| 16 | 13 | 16 |
+| 14 | 13 | 16 |
 
 *Darkvision 60 ft.*
 
@@ -90,27 +90,26 @@ tags:
 
 | Skill | Mod | Bonus | Proficient? |
 | :--- | :--- | :---: | :---: |
-| Acrobatics | DEX | +3 | |
-| Animal Handling | WIS | +4 | |
-| Arcana | INT | +3 | |
-| Athletics | STR | +0 | |
-| Deception | CHA | +1 | |
-| History | INT | +5 | ✓ |
+| Acrobatics | DEX | +3 |  |
+| Animal Handling | WIS | +4 |  |
+| Arcana | INT | +3 |  |
+| Athletics | STR | +0 |  |
+| Deception | CHA | +1 |  |
+| History | INT | +3 |  |
 | Insight | WIS | +6 | ✓ |
-| Intimidation | CHA | +1 | |
-| Investigation | INT | +3 | |
+| Intimidation | CHA | +1 |  |
+| Investigation | INT | +3 |  |
 | Medicine | WIS | +6 | ✓ |
-| Nature | INT | +5 | ✓ |
-| Perception | WIS | +6 | ✓ |
-| Performance | CHA | +1 | |
-| Persuasion | CHA | +1 | |
+| Nature | INT | +3 |  |
+| Perception | WIS | +4 |  |
+| Performance | CHA | +1 |  |
+| Persuasion | CHA | +3 | ✓ |
 | Religion | INT | +5 | ✓ |
-| Sleight of Hand | DEX | +3 | |
-| Stealth | DEX | +3 | |
-| Survival | WIS | +4 | |
+| Sleight of Hand | DEX | +3 |  |
+| Stealth | DEX | +3 |  |
+| Survival | WIS | +6 | ✓ |
 
-*Nature proficiency from **Acolyte of Nature** (Nature Domain 1st-level feature).*
-*Perception proficiency from **Valley Elf Keen Senses**.*
+*Proficiencies as on D&D Beyond (2026-11-28). Survival from **Acolyte of Nature** (Nature Domain 1st-level feature).*
 
 ### Proficiencies & Training
 
@@ -163,7 +162,7 @@ tags:
 - **Charm Animals and Plants** *(Nature Domain)* — Action. Beasts and plant creatures within 30 ft. make WIS save (DC 14) or are Charmed for 1 minute or until damaged.
 
 **Nature Domain Features:**
-- **Acolyte of Nature** *(1st)* — Learn one druid cantrip; gain proficiency in Animal Handling, Nature, or Survival *(Rowena chose Nature)*.
+- **Acolyte of Nature** *(1st)* — Learn one druid cantrip; gain proficiency in Animal Handling, Nature, or Survival *(Rowena chose Survival)*.
 - **Bonus Proficiency** *(1st)* — Proficiency in Heavy Armor.
 - **Dampen Elements** *(3rd)* — Reaction when a creature within 30 ft. takes acid, cold, fire, lightning, or thunder damage: grant resistance to that damage for that instance.
 
@@ -173,7 +172,6 @@ tags:
 
 **Ability Score Increase:** +2 DEX, +1 INT, −1 STR
 **Darkvision:** 60 ft.
-**Keen Senses:** Proficiency in Perception
 **Fey Ancestry:** Advantage on saving throws vs. charm; immune to magical sleep
 **Trance:** 4 hours of meditation replaces a long rest
 **Valley Elf Heritage:** *(Confirm additional features with player — potential Vanguard Scout speed bonus or Arcane Resistance)*
