@@ -121,7 +121,7 @@ Male · 23 · 6′0″ · 185 lb · sandy brown hair · deep blue eyes · skin w
 **Armor:** Light
 **Weapons:** Simple
 **Tools:** Playing card set
-**Languages:** Common, Elvish, Gnomish, Infernal
+**Languages:** Common, Elvish, Infernal
 
 ### Spellcasting — Warlock (Pact Magic)
 
