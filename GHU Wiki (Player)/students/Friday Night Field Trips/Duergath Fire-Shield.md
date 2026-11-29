@@ -1,5 +1,4 @@
 ---
-draft: true
 name: Duergath Fire-Shield
 class: Cleric (Light Domain)
 level: 3
