@@ -162,7 +162,7 @@ tags:
 
 **Spellcasting:** WIS | Spell Save DC 14 | Spell Attack +6
 **Spell Slots:** 1st Level — 4 slots | 2nd Level — 2 slots
-**Prepared:** 7 + domain spells *(player to declare)*
+**Prepared:** 7 + domain spells *(from D&D Beyond, 2026-11-28)*
 
 | Level | Spell | Save/Atk | Time | Range | Components | Duration | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -173,7 +173,13 @@ tags:
 | 1st | Sleep | — | 1A | 90 ft. | V, S, M | 1 minute | Domain — always prepared |
 | 2nd | Moonbeam | CON 14 | 1A | 120 ft. | V, S, M | Conc., 1 min. | Domain — always prepared |
 | 2nd | See Invisibility | — | 1A | Self | V, S, M | 1 hour | Domain — always prepared |
-| — | *(7 prepared spells TBD)* | | | | | | |
+| 1st | Bane | CHA 14 | 1A | 30 ft. | V, S, M | Conc., 1 min. | Prepared; −1d4 to attacks and saves, up to 3 creatures |
+| 1st | Cure Wounds | — | 1A | Touch | V, S | Instantaneous | Prepared; 1d8 + mod healing |
+| 1st | Guiding Bolt | +6 | 1A | 120 ft. | V, S | 1 round | Prepared; 4d6 radiant; next attack on target has advantage |
+| 1st | Healing Word | — | 1BA | 60 ft. | V | Instantaneous | Prepared; 1d4 + WIS healing |
+| 1st | Sanctuary | WIS 14 | 1BA | 30 ft. | V, S, M | 1 minute | Prepared |
+| 1st | Shield of Faith | — | 1BA | 60 ft. | V, S, M | Conc., 10 min. | Prepared; +2 AC |
+| 2nd | Prayer of Healing | — | 10 min. | 30 ft. | V | Instantaneous | Prepared; 2d8 + WIS healing, up to six creatures |
 
 ### Equipment
 

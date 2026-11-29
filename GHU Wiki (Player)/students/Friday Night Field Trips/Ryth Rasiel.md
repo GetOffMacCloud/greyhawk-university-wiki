@@ -39,7 +39,7 @@ tags:
 > | **Titles** | — |
 > | **Minor** | None |
 > | **Organization** | None |
-> | **D&D Beyond** | — |
+> | **D&D Beyond** | [Character Sheet](https://www.dndbeyond.com/characters/156347223) |
 
 ---
 
@@ -117,7 +117,7 @@ tags:
 **Armor:** None
 **Weapons:** Simple, shortsword
 **Tools:** Birdpipes, Carpenter's Tools, Disguise Kit
-**Languages:** Common, Common Sign Language
+**Languages:** Common, Auran
 
 ### Class Features
 

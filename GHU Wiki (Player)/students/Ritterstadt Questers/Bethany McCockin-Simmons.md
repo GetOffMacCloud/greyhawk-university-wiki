@@ -120,11 +120,12 @@ tags:
 
 **Divine Sense** *(3 uses / long rest)* — As an action, detect good and evil. Know the location of any celestial, fiend, or undead not behind total cover within 60 ft., and anything affected by the *hallow* spell. Lasts until the end of next turn.
 
-**Lay on Hands** *(20 HP pool / long rest — 5 × paladin level; **was 15, a Level 3 value**)* — Touch a creature to restore HP from the pool (1 HP per point spent), or expend 5 HP to cure one disease or poison.
+**Lay on Hands** *(20 HP pool / long rest — 5 × paladin level)* — Touch a creature to restore HP from the pool (1 HP per point spent), or expend 5 HP to cure one disease or poison.
 
 **Fighting Style: Defense** — +1 bonus to AC while wearing armor.
 
 **Spellcasting** — CHA modifier | Spell DC 12 | Spell Attack +4 | 3× 1st-level slots
+- *Prepared (CHA mod + half paladin level = 4; 3 chosen on D&D Beyond, 2026-11-28):* Cure Wounds, Searing Smite, Wrathful Smite
 
 **Divine Smite** — On a melee hit, expend a spell slot to deal 2d8 radiant damage +1d8 per slot level above 1st (max 5d8), +1d8 vs. undead or fiends (max 6d8 total).
 

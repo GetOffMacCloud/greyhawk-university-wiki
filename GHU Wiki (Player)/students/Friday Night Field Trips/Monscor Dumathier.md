@@ -22,7 +22,7 @@ tags:
 ---
 
 # 🎓 Monscor Dumathier
-**Class:** Cleric (Life Domain) | **Level:** 3 
+**Class:** Cleric 3 (Life Domain) | **Level:** 3 
 
 > [!infobox]
 > ![[Monscor Dumathier - Portrait.webp|250]]
@@ -119,7 +119,7 @@ tags:
 ### Proficiencies & Training
 
 **Armor:** Light, Medium, Heavy, Shields
-**Weapons:** Simple, battleaxe, handaxe, light hammer, warhammer
+**Weapons:** Simple, battleaxe, handaxe, light hammer, warhammer, war pick *(Iron Hills Miner)*
 **Tools:** Mason's Tools
 **Languages:** Common, Dwarvish, Deep Speech, Infernal
 
@@ -149,6 +149,7 @@ tags:
 **Darkvision:** 60 ft.
 **Dwarven Resilience:** Advantage on saves against poison; resistance to poison damage.
 **Dwarven Combat Training:** Battleaxe, handaxe, light hammer, warhammer.
+**Dwarven Heritage: Iron Hills Miner:** Proficiency with the War Pick and Handaxe; Advantage on checks made to detect sliding walls or pit traps.
 **Tool Proficiency:** Mason's tools.
 **Stonecunning:** History checks on the origin of stonework count as proficient with double proficiency.
 **Dwarven Toughness:** +1 HP per level.
@@ -165,7 +166,7 @@ tags:
 
 **Spellcasting:** WIS | Spell Save DC 14 | Spell Attack +6 *(with amulet)*
 **Spell Slots:** 1st Level — 4 slots | 2nd Level — 2 slots
-**Prepared:** 6 + domain spells *(player to declare)*
+**Prepared:** 6 + domain spells *(from D&D Beyond, 2026-11-28)*
 
 | Level | Spell | Save/Atk | Time | Range | Components | Duration | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -176,7 +177,12 @@ tags:
 | 1st | Cure Wounds | — | 1A | Touch | V, S | Instantaneous | Domain — always prepared |
 | 2nd | Lesser Restoration | — | 1A | Touch | V, S | Instantaneous | Domain — always prepared |
 | 2nd | Spiritual Weapon | +6 | 1BA | 60 ft. | V, S | 1 minute | Domain — always prepared |
-| — | *(6 prepared spells TBD)* | | | | | | |
+| 1st | Bane | CHA 14 | 1A | 30 ft. | V, S, M | Conc., 1 min. | Prepared; −1d4 to attacks and saves, up to 3 creatures |
+| 1st | Guiding Bolt | +6 | 1A | 120 ft. | V, S | 1 round | Prepared; 4d6 radiant; next attack on target has advantage |
+| 1st | Healing Word | — | 1BA | 60 ft. | V | Instantaneous | Prepared; 1d4 + WIS healing |
+| 1st | Inflict Wounds | +6 | 1A | Touch | V, S | Instantaneous | Prepared; 3d10 necrotic (melee spell attack) |
+| 1st | Protection from Evil and Good | — | 1A | Touch | V, S, M | Conc., 10 min. | Prepared; Material consumed |
+| 1st | Shield of Faith | — | 1BA | 60 ft. | V, S, M | Conc., 10 min. | Prepared; +2 AC |
 
 ### Equipment
 

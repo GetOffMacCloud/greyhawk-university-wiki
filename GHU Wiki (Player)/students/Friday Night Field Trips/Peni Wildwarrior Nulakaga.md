@@ -39,7 +39,7 @@ tags:
 > | **Titles** | — |
 > | **Minor** | None |
 > | **Organization** | None |
-> | **D&D Beyond** | — |
+> | **D&D Beyond** | [Character Sheet](https://www.dndbeyond.com/characters/122500272) |
 
 ---
 

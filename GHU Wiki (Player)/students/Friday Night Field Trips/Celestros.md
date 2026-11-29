@@ -2,7 +2,7 @@
 name: Celestros
 class: Sorcerer (Wild Magic)
 level: 3
-ancestry: Variant Human
+ancestry: Suloise
 major: Undeclared
 minor: None
 year: Freshman
@@ -31,7 +31,7 @@ tags:
 > | :--- | :--- |
 > | **Status** | Enrolled |
 > | **Year** | Freshman |
-> | **Ancestry** | Variant Human |
+> | **Ancestry** | Suloise |
 > | **Background** | Astral Drifter |
 > | **Alignment** | — |
 > | **Faith** | — |
@@ -39,7 +39,7 @@ tags:
 > | **Titles** | — |
 > | **Minor** | None |
 > | **Organization** | None |
-> | **D&D Beyond** | — |
+> | **D&D Beyond** | [Character Sheet](https://www.dndbeyond.com/characters/115598960) |
 
 ---
 
@@ -61,25 +61,23 @@ tags:
 
 | STR | DEX | CON | INT | WIS | CHA |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 12 (+1) | 14 (+2) | 15 (+2) | 16 (+3) | 15 (+2) | 18 (+4) |
+| 11 (+0) | 14 (+2) | 15 (+2) | 16 (+3) | 15 (+2) | 17 (+3) |
 
-*Variant Human +1 / +1 included in the totals above.*
+*Suloise species modifiers (+2 INT, +1 DEX, −1 CON) included in the totals above.*
 
 ### Combat Statistics
 
 | HP | AC | Initiative | Speed | Proficiency Bonus | Hit Dice |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 20 | 12 | +2 | 30 ft. | +2 | 3d6 |
+| 20 | 12 | +4 | 30 ft. | +2 | 3d6 |
 
-*AC: 10 + DEX 2 (15 with Mage Armor).*
+*AC: 10 + DEX 2 (15 with Mage Armor). Initiative: DEX 2 + Slerotin's Eye 2.*
 
 ### Saving Throws
 
 | STR | DEX | CON | INT | WIS | CHA |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| +1 | +2 | +4 ✓ | +3 | +2 | +6 ✓ |
-
-*War Caster: advantage on CON saves to maintain concentration.*
+| +0 | +2 | +4 ✓ | +3 | +2 | +5 ✓ |
 
 ### Senses
 
@@ -94,34 +92,34 @@ tags:
 | Acrobatics | DEX | +2 | |
 | Animal Handling | WIS | +2 | |
 | Arcana | INT | +5 | ✓ |
-| Athletics | STR | +1 | |
-| Deception | CHA | +4 | |
+| Athletics | STR | +0 | |
+| Deception | CHA | +3 | |
 | History | INT | +3 | |
 | Insight | WIS | +4 | ✓ |
-| Intimidation | CHA | +4 | |
+| Intimidation | CHA | +3 | |
 | Investigation | INT | +3 | |
 | Medicine | WIS | +2 | |
 | Nature | INT | +3 | |
 | Perception | WIS | +2 | |
-| Performance | CHA | +6 | ✓ |
-| Persuasion | CHA | +6 | ✓ |
+| Performance | CHA | +3 | |
+| Persuasion | CHA | +5 | ✓ |
 | Religion | INT | +5 | ✓ |
 | Sleight of Hand | DEX | +2 | |
 | Stealth | DEX | +2 | |
 | Survival | WIS | +2 | |
 
-*Astral Drifter background: Insight, Religion. Sorcerer class picks: Arcana, Persuasion. Variant Human skill: Performance.*
+*Astral Drifter background: Insight, Religion. Sorcerer class picks: Arcana, Persuasion.*
 
 ### Proficiencies & Training
 
 **Armor:** None
 **Weapons:** Dagger, dart, sling, quarterstaff, light crossbow
 **Tools:** None
-**Languages:** Common, Celestial, Draconic, Gith
+**Languages:** Common, Ancient Suloise, Celestial, Gith
 
 ### Class Features
 
-**Spellcasting** *(CHA)* — Spell Save DC 14 | Spell Attack Bonus +6. Known-spell caster; arcane focus.
+**Spellcasting** *(CHA)* — Spell Save DC 13 | Spell Attack Bonus +5. Known-spell caster; arcane focus.
 
 **Sorcerous Origin: Wild Magic**
 
@@ -137,46 +135,47 @@ tags:
 
 ### Feats
 
-**War Caster** *(Variant Human feat)* — Advantage on CON saves to maintain concentration; somatic components with hands full; cast a 1-action single-target spell as an opportunity attack.
-
 **Magic Initiate (Cleric)** *(Astral Drifter)* — *Toll the Dead, Sacred Flame*; *Healing Word* once per long rest. Casting ability WIS.
 
-### Species Traits (Variant Human — Basic Rules)
+### Species Traits (Suloise)
 
-**Ability Score Increase:** +1 to two different scores
-**Skills:** Proficiency in one skill (Performance)
-**Feat:** One feat (War Caster)
-**Languages:** Common + one extra
+**Ability Score Increase:** +2 INT, +1 DEX, −1 CON
+**Size:** Medium
+**Speed:** 30 ft.
+**Ancestral Arcanist:** One cantrip of his choice from the Wizard spell list, using INT. *(Not yet chosen on D&D Beyond.)*
+**Slerotin's Eye:** +2 to Initiative rolls.
+**Suloise Heritage:** Choose one of — Northern Lineage (Thillonrian: resistance to cold), Southern Lineage (Amedio/Hepmonaland: resistance to fire), or High-Noble Lineage (Keoland/Central: Arcana proficiency and one extra language) *(not yet chosen)*
+**Languages:** Common, Ancient Suloise
 
 ### Weapons
 
 | Weapon | Range | Hit | Damage | Properties |
 | :--- | :--- | :---: | :--- | :--- |
-| Fire Bolt | 120 ft. | +6 | 1d10 fire | Cantrip |
-| Chill Touch | 120 ft. | +6 | 1d8 necrotic | Cantrip |
+| Fire Bolt | 120 ft. | +5 | 1d10 fire | Cantrip |
+| Chill Touch | 120 ft. | +5 | 1d8 necrotic | Cantrip |
 | Crossbow, Light | 80/320 ft. | +4 | 1d8+2 piercing | Simple, Ammunition, Loading, Two-Handed *(sheet lists "Slow" ⚠️)* |
 | Dagger (×2) | 5 ft. / 20/60 ft. | +4 | 1d4+2 piercing | Simple, Finesse, Light, Thrown *(sheet lists "Nick" ⚠️)* |
 | Scimitar | 5 ft. | +2 | 1d6+2 slashing | Martial, Finesse, Light — not proficient *(sheet lists "Nick" ⚠️)* |
 
 ### Spells
 
-**Spellcasting:** CHA | Spell Save DC 14 | Spell Attack +6
+**Spellcasting:** CHA | Spell Save DC 13 | Spell Attack +5
 **Spell Slots:** 1st Level — 4 slots | 2nd Level — 2 slots
 **Sorcery Points:** 3
 
 | Level | Spell | Save/Atk | Time | Range | Components | Duration | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| Cantrip | Fire Bolt | +6 | 1A | 120 ft. | V, S | Instantaneous | |
-| Cantrip | Chill Touch | +6 | 1A | 120 ft. | V, S | 1 round | |
-| Cantrip | Mind Sliver | INT 14 | 1A | 60 ft. | V | 1 round | |
+| Cantrip | Fire Bolt | +5 | 1A | 120 ft. | V, S | Instantaneous | |
+| Cantrip | Chill Touch | +5 | 1A | 120 ft. | V, S | 1 round | |
+| Cantrip | Mind Sliver | INT 13 | 1A | 60 ft. | V | 1 round | |
 | Cantrip | Light | — | 1A | Touch | V, M | 1 hour | |
 | Cantrip | Toll the Dead | WIS 12 | 1A | 60 ft. | V, S | Instantaneous | Magic Initiate (WIS) |
 | Cantrip | Sacred Flame | DEX 12 | 1A | 60 ft. | V, S | Instantaneous | Magic Initiate (WIS) |
 | 1st | Mage Armor | — | 1A | Touch | V, S, M | 8 hours | |
 | 1st | Shield | — | 1R | Self | V, S | 1 round | |
-| 1st | Chromatic Orb | +6 | 1A | 90 ft. | V, S, M | Instantaneous | |
+| 1st | Chromatic Orb | +5 | 1A | 90 ft. | V, S, M | Instantaneous | |
 | 1st | Healing Word | — | 1BA | 60 ft. | V | Instantaneous | Magic Initiate — 1/LR free |
-| 2nd | Dragon's Breath | DEX 14 | 1BA | Touch | V, S, M | Conc., 1 min. | |
+| 2nd | Dragon's Breath | DEX 13 | 1BA | Touch | V, S, M | Conc., 1 min. | |
 
 ### Equipment
 

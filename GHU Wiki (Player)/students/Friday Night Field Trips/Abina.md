@@ -110,7 +110,7 @@ tags:
 ### Proficiencies & Training
 
 **Proficiencies:** Thieves' Tools, Spear, Shortsword, Longbow, Net, Smith's Tools, Light Armor, Simple Weapons, Crossbow, Hand, Longsword, Rapier, Navigator's Tools, Vehicles (Water)
-**Languages:** Thieves' Cant, Elven, Sylvan, Broken Common
+**Languages:** Thieves' Cant, Elven, Sylvan, Broken Common, Westron, Sindarin *(Westron and Sindarin by table house rule)*
 
 ### Class Features
 

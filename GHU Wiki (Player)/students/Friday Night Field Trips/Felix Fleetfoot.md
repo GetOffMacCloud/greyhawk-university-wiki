@@ -108,7 +108,7 @@ tags:
 
 ### Proficiencies & Training
 
-**Proficiencies:** Light Armor, Simple Weapons, Crossbow, Hand, Longsword, Rapier, Shortsword, Thieves' Tools, Disguise Kit, Playing Card Set
+**Proficiencies:** Light Armor, Simple Weapons, Crossbow, Hand, Longsword, Rapier, Shortsword, Sling *(Elmshire Slinger)*, Thieves' Tools, Disguise Kit, Playing Card Set
 **Languages:** Thieves' Cant, Common, Halfling
 
 ### Class Features
@@ -135,7 +135,7 @@ tags:
 
 **Nimble** — You can move through the space of any creature that is of a size larger than yours.
 
-**Lightfoot Heritage** — *Not yet chosen on D&D Beyond.*
+**Lightfoot Heritage: Elmshire Slinger** — You have mastered the traditional weapon of your people. You gain proficiency with the Sling. You can draw, load, and fire a sling as part of a single action — no free hand required. When you score a critical hit with a sling, you can roll the damage die one additional time and add it to the damage.
 
 **City Secrets** — You know the secret patterns and flow to cities and can find passages through the urban sprawl that others would miss. When you are not in combat, you (and companions you lead) can travel between any two locations in the city twice as fast as your speed would normally allow.
 

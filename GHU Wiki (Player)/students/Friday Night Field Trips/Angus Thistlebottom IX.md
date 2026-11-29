@@ -90,7 +90,7 @@ tags:
 | Animal Handling | WIS | +5 | ✓ |
 | Arcana | INT | +1 |  |
 | Athletics | STR | +4 | ✓ |
-| Deception | CHA | +3 |  |
+| Deception | CHA | +5 | ✓ |
 | History | INT | +1 |  |
 | Insight | WIS | +3 |  |
 | Intimidation | CHA | +3 |  |
@@ -144,7 +144,7 @@ tags:
 
 **Nimble** — You can move through the space of any creature that is of a size larger than yours.
 
-**Lightfoot Heritage** — *Not yet chosen on D&D Beyond.*
+**Lightfoot Heritage: Irksome Nicknames** — You possess a dozen baffling aliases that you use to confuse outsiders and authorities. You gain proficiency in the Deception skill. You have Advantage on Charisma (Deception) checks made to pass yourself off as someone else or to deny your true identity.
 
 **Wanderer** — You have an excellent memory for maps and geography, and you can always recall the general layout of terrain, settlements, and other features around you. In addition, you can find food and fresh water for yourself and up to five other people each day, provided that the land offers berries, small game, water, and so…
 

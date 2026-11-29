@@ -2,7 +2,7 @@
 name: Krate
 class: Barbarian (Path of the Berserker)
 level: 3
-ancestry: Goliath (Half-Ogre)
+ancestry: Glacier-Stalker
 major: Undeclared
 minor: None
 year: Freshman
@@ -32,7 +32,7 @@ tags:
 > | :--- | :--- |
 > | **Status** | Enrolled |
 > | **Year** | Freshman |
-> | **Ancestry** | Goliath (Half-Ogre) |
+> | **Ancestry** | Glacier-Stalker |
 > | **Background** | Gladiator |
 > | **Alignment** | Chaotic Good |
 > | **Faith** | — |
@@ -110,7 +110,7 @@ tags:
 ### Proficiencies & Training
 
 **Proficiencies:** Light Armor, Medium Armor, Shields, Simple Weapons, Martial Weapons, Disguise Kit, Lute
-**Languages:** Common, Giant
+**Languages:** Common, High-Kin tongue *(a rumbling dialect of Giant shared by all Goliath tribes)*
 
 ### Class Features
 
@@ -126,13 +126,17 @@ tags:
 
 **Primal Path** — At 3rd level, you choose a path that shapes the nature of your rage. Your choice grants you features at 3rd level and again at 6th, 10th, and 14th levels.
 
-### Species Traits (Goliath (Half-Ogre))
+### Species Traits (Glacier-Stalker)
+
+**Ability Score Increase** — +2 STR, +2 CON, +1 DEX, −1 INT, −1 CHA *(included in the totals above)*.
 
 **Powerful Build** — You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
 
-**Stone's Endurance** — When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled, and reduce the damage by that total.
+**Mountain Born** — You are naturally acclimated to high altitudes, including elevations above 20,000 feet. You have resistance to cold damage, and you suffer no ill effects from extreme cold environments.
 
-**Goliath Heritage** — *Not yet chosen on D&D Beyond.*
+**Stone's Endurance** — When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled, and reduce the damage by that total. After you use this trait, you can't use it again until you finish a short or long rest.
+
+**Glacier-Stalker Heritage: Blizzard Sentinel** — You are a guardian of the high passes. You gain proficiency in Perception. You are not affected by difficult terrain caused by ice or snow, and you have Advantage on Wisdom (Perception) checks in cold or icy environments.
 
 **By Popular Demand** — You can always find a place to perform in any place that features combat for entertainment — perhaps a gladiatorial arena or secret pit fighting club. At such a place, you receive free lodging and food of a modest or comfortable standard (depending on the quality of the establishment), as long as you perform each…
 

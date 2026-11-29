@@ -59,47 +59,49 @@ tags:
 
 | STR | DEX | CON | INT | WIS | CHA |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 20 (+5) | 11 (+0) | 15 (+2) | 9 (-1) | 14 (+2) | 19 (+4) |
+| 18 (+4) | 12 (+1) | 14 (+2) | 10 (+0) | 14 (+2) | 18 (+4) |
+
+*Ash-Walker species modifiers (+2 STR, +1 CON, +1 CHA, −1 INT, −1 DEX) included in the totals above.*
 
 ### Combat Statistics
 
 | HP | AC | Initiative | Speed | Proficiency Bonus | Hit Dice |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 28 | 16 | +0 | 30 ft. | +2 | 3d10 |
+| 28 | 16 | +1 | 30 ft. | +2 | 3d10 |
 
 ### Saving Throws
 
 | STR | DEX | CON | INT | WIS | CHA |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| +5 | +0 | +2 | -1 | +4 ✓ | +6 ✓ |
+| +4 | +1 | +2 | +0 | +4 ✓ | +6 ✓ |
 
 ### Senses
 
 | Passive Perception | Passive Investigation | Passive Insight |
 | :---: | :---: | :---: |
-| 12 | 9 | 12 |
+| 12 | 10 | 12 |
 
 ### Skills
 
 | Skill | Mod | Bonus | Proficient? |
 | :--- | :--- | :---: | :---: |
-| Acrobatics | DEX | +0 |  |
+| Acrobatics | DEX | +1 |  |
 | Animal Handling | WIS | +2 |  |
-| Arcana | INT | +1 | ✓ |
-| Athletics | STR | +5 |  |
+| Arcana | INT | +2 | ✓ |
+| Athletics | STR | +4 |  |
 | Deception | CHA | +4 |  |
-| History | INT | -1 |  |
+| History | INT | +0 |  |
 | Insight | WIS | +2 |  |
 | Intimidation | CHA | +6 | ✓ |
-| Investigation | INT | -1 |  |
+| Investigation | INT | +0 |  |
 | Medicine | WIS | +2 |  |
-| Nature | INT | -1 |  |
+| Nature | INT | +0 |  |
 | Perception | WIS | +2 |  |
 | Performance | CHA | +4 |  |
 | Persuasion | CHA | +6 | ✓ |
-| Religion | INT | +1 | ✓ |
-| Sleight of Hand | DEX | +0 |  |
-| Stealth | DEX | +0 |  |
+| Religion | INT | +2 | ✓ |
+| Sleight of Hand | DEX | +1 |  |
+| Stealth | DEX | +1 |  |
 | Survival | WIS | +2 |  |
 
 ### Proficiencies & Training
@@ -137,7 +139,7 @@ tags:
 
 **Volcanic Resilience** — Altered by the Hellfurnaces and your fire giant ancestry, you have resistance to fire damage.
 
-**Stone's Endurance** — When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled, and reduce the damage by that total.
+**Stone's Endurance** — When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled, and reduce the damage by that total. You can use this trait a number of times equal to your proficiency bonus (2), regaining all uses on a long rest.
 
 **Ash-Walker Heritage: Heart of the Caldera** — Your blood burns with the heat of the Hellfurnaces. When you take damage from a creature within 5 feet of you, you can use your reaction to deal fire damage equal to your Constitution modifier to the attacker.
 
@@ -147,9 +149,9 @@ tags:
 
 | Weapon | Hit | Damage | Properties |
 | :--- | :---: | :--- | :--- |
-| Greatclub | +7 | 1d8+5 bludgeoning | Two-Handed, Push |
-| Greatsword | +7 | 2d6+5 slashing | Heavy, Two-Handed, Graze |
-| Longbow | +2 | 1d8 piercing | Ammunition (150/600), Heavy, Range, Two-Handed, Slow |
+| Greatclub | +6 | 1d8+4 bludgeoning | Two-Handed, Push |
+| Greatsword | +6 | 2d6+4 slashing | Heavy, Two-Handed, Graze |
+| Longbow | +3 | 1d8+1 piercing | Ammunition (150/600), Heavy, Range, Two-Handed, Slow |
 
 ### Spells
 
@@ -160,12 +162,14 @@ tags:
 | Level | Spell | Time | Range | Components | Duration | Source |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
 | Cantrip | Chill Touch | 1 action | 120 ft. | V, S | 1 Round | Class Feature Spells |
+| Cantrip | Spare the Dying | 1 action | Touch | V, S | Instantaneous | Class Feature Spells |
 | 1st | Command | 1 action | 60 ft. | V | 1 Round | Spells (Paladin) |
 | 1st | Cure Wounds | 1 action | Touch | V, S | Instantaneous | Spells (Paladin) |
 | 1st | Divine Favor | 1 bonus action | Self | V, S | Concentration, up to 1 Minute | Spells (Paladin) |
 | 1st | Protection from Evil and Good | 1 action | Touch | V, S, M (holy water or powdered silver and iron, which the spell consumes) | Concentration, up to 10 Minute | Spells (Paladin) |
 | 1st | Wrathful Smite | 1 bonus action | Self | V | Concentration, up to 1 Minute | Spells (Paladin) |
 | 2nd | Blindness/Deafness | 1 action | 30 ft. | V | 1 Minute | Class Feature Spells |
+| 2nd | Ray of Enfeeblement | 1 action | 60 ft. | V, S | Concentration, up to 1 Minute | Class Feature Spells |
 
 ### Equipment
 
@@ -185,7 +189,7 @@ tags:
 | Torch | 10 | 10 lb. |
 | Waterskin | 1 | 5 lb. |
 
-**Total Weight Carried:** 132 lb. | **Carrying Capacity:** 600 lb.
+**Total Weight Carried:** 132 lb. | **Carrying Capacity:** 540 lb. *(Powerful Build)*
 
 **Currency:** —
 

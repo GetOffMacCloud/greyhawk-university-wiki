@@ -92,7 +92,7 @@ tags:
 | Arcana | INT | +1 |  |
 | Athletics | STR | +0 |  |
 | Deception | CHA | +2 |  |
-| History | INT | +1 |  |
+| History | INT | +3 | ✓ |
 | Insight | WIS | +6 | ✓ |
 | Intimidation | CHA | +2 |  |
 | Investigation | INT | +1 |  |
@@ -109,7 +109,7 @@ tags:
 ### Proficiencies & Training
 
 **Proficiencies:** Light Armor, Medium Armor, Shields, Club, Dagger, Dart, Javelin, Mace, Quarterstaff, Scimitar, Sickle, Sling, Spear, Herbalism Kit, Dice Set
-**Languages:** Druidic, Dwarvish, Common, Flan
+**Languages:** Druidic, Dwarvish, Common, Flan, Old Ferral *(Tenha Lineage)*
 
 ### Class Features
 
@@ -135,7 +135,10 @@ tags:
 
 **Earth-Bonded** — You have a mystical connection to the natural world. You have Advantage on saving throws against being Poisoned or contracting Diseases.
 
-**Flannae Heritage** — *Not yet chosen on D&D Beyond.*
+**Flannae Heritage: Tenha Lineage (Northeast)** — Your people are the keepers of the ancient Flannae chronicles, possessing a resilience born from centuries of defending their borders.
+- *Skills:* Proficiency in History and Insight.
+- *Ancient Memory:* You can read and write Old Ferral (the secret tongue of the Flannae), and you add your Wisdom modifier to any Intelligence (History) check about the ruins or lore of the Flanaess.
+- *Resolute Mind:* Advantage on saving throws against being Charmed.
 
 **All Eyes on You** — Your accent, mannerisms, figures of speech, and perhaps even your appearance all mark you as foreign. Curious glances are directed your way wherever you go, which can be a nuisance, but you also gain the friendly interest of scholars and others intrigued by far-off lands, to say nothing of everyday folk who are eager…
 

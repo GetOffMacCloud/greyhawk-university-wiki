@@ -125,7 +125,7 @@ tags:
 
 **Slerotin’s Eye** — Touched by the prophetic blood of the Last Mage of Power, you gain a +2 bonus to all Initiative rolls.
 
-**Suloise Heritage** — *Not yet chosen on D&D Beyond.*
+**Suloise Heritage: Southern Lineage (Amedio/Hepmonaland)** — You have resistance to Fire damage.
 
 **Ship’s Passage** — When you need to, you can secure free passage on a sailing ship for yourself and your adventuring companions. You might sail on the ship you served on, or another ship you have good relations with (perhaps one captained by a former crewmate).
 

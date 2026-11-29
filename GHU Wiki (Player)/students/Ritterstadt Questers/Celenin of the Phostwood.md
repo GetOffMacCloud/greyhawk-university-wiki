@@ -43,7 +43,7 @@ tags:
 > | **Titles** | Provisional Warden · Node-Attested |
 > | **Minor** | None |
 > | **Organization** | None |
-> | **D&D Beyond** | — |
+> | **D&D Beyond** | [Character Sheet](https://www.dndbeyond.com/characters/166291500) |
 
 ---
 

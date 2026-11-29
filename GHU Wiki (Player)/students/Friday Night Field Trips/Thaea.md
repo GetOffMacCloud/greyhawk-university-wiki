@@ -163,7 +163,7 @@ tags:
 
 **Spellcasting:** INT | Spell Save DC 14 | Spell Attack +6
 **Spell Slots:** 1st Level — 4 slots | 2nd Level — 2 slots
-**Prepared:** 7 *(player to declare)*
+**Prepared:** 7 *(from D&D Beyond, 2026-11-28; the other two spellbook spells are known but not prepared)*
 
 | Level | Spell | Save/Atk | Time | Range | Components | Duration | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -173,15 +173,15 @@ tags:
 | Cantrip | Sacred Flame | DEX 14 | 1A | 60 ft. | V, S | Instantaneous | Astral Fire (INT) |
 | Cantrip | Toll the Dead | WIS 12 | 1A | 60 ft. | V, S | Instantaneous | Magic Initiate (WIS) |
 | Cantrip | Guidance | — | 1A | Touch | V, S | Conc., 1 min. | Magic Initiate (WIS) |
-| 1st | Mage Armor | — | 1A | Touch | V, S, M | 8 hours | Spellbook |
-| 1st | Shield | — | 1R | Self | V, S | 1 round | Spellbook |
-| 1st | Magic Missile | — | 1A | 120 ft. | V, S | Instantaneous | Spellbook |
-| 1st | Silvery Barbs | — | 1R | 60 ft. | V | Instantaneous | Spellbook ⚠️ |
+| 1st | Mage Armor | — | 1A | Touch | V, S, M | 8 hours | Spellbook — prepared |
+| 1st | Shield | — | 1R | Self | V, S | 1 round | Spellbook — prepared |
+| 1st | Magic Missile | — | 1A | 120 ft. | V, S | Instantaneous | Spellbook — prepared |
+| 1st | Silvery Barbs | — | 1R | 60 ft. | V | Instantaneous | Spellbook — prepared ⚠️ |
 | 1st | Tasha's Hideous Laughter | WIS 14 | 1A | 30 ft. | V, S, M | Conc., 1 min. | Spellbook |
-| 1st | Tasha's Caustic Brew | DEX 14 | 1A | Self (30-ft. line) | V, S, M | Conc., 1 min. | Spellbook |
+| 1st | Tasha's Caustic Brew | DEX 14 | 1A | Self (30-ft. line) | V, S, M | Conc., 1 min. | Spellbook — prepared |
 | 1st | Healing Word | — | 1BA | 60 ft. | V | Instantaneous | Magic Initiate — 1/LR free |
-| 2nd | Dragon's Breath | DEX 14 | 1BA | Touch | V, S, M | Conc., 1 min. | Spellbook |
-| 2nd | Crown of Madness | WIS 14 | 1A | 120 ft. | V, S | Conc., 1 min. | Spellbook |
+| 2nd | Dragon's Breath | DEX 14 | 1BA | Touch | V, S, M | Conc., 1 min. | Spellbook — prepared |
+| 2nd | Crown of Madness | WIS 14 | 1A | 120 ft. | V, S | Conc., 1 min. | Spellbook — prepared |
 | 2nd | Hold Person | WIS 14 | 1A | 60 ft. | V, S, M | Conc., 1 min. | Spellbook |
 
 ### Equipment

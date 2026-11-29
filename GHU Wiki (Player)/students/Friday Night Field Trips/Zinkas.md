@@ -106,7 +106,7 @@ tags:
 
 ### Proficiencies & Training
 
-**Proficiencies:** Longsword, Longbow, Shortbow, Shortsword, Cook's Utensils, Light Armor, Medium Armor, Heavy Armor, Shields, Simple Weapons, Martial Weapons
+**Proficiencies:** Longsword, Longbow, Shortbow, Shortsword, Cook's Utensils, Light Armor, Medium Armor, Heavy Armor, Shields, Simple Weapons, Martial Weapons, Net *(Grugach Trapper)*
 **Languages:** Draconic, Common, Elven
 
 ### Class Features
@@ -153,7 +153,7 @@ tags:
 
 **Fleet of Foot** — Your base walking speed increases to 35 feet.
 
-**Sylvan Heritage** — *Not yet chosen on D&D Beyond.*
+**Sylvan Heritage: Grugach Trapper** — You have lived by snare and ambush. You gain proficiency in Survival and with the Handaxe and Net. You have Advantage on checks made to craft or detect mechanical traps (pits, snares, spikes). *(Wild Elf only in the vault; allowed for Zinkas as a table exception.)*
 
 **Fortune’s Favor** — Your unexpected good fortune is reflected by a minor boon. You gain the Lucky, Magic Initiate, or Skilled feat (your choice).
 

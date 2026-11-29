@@ -39,7 +39,7 @@ tags:
 > | **Titles** | — |
 > | **Minor** | None |
 > | **Organization** | None |
-> | **D&D Beyond** | — |
+> | **D&D Beyond** | [Character Sheet](https://www.dndbeyond.com/characters/156731196) |
 
 ---
 
@@ -122,7 +122,7 @@ tags:
 **Armor:** Light, Medium, Heavy, Shields
 **Weapons:** Simple, Martial
 **Tools:** None
-**Languages:** Common, Common Sign Language, Draconic, Elvish, Sylvan
+**Languages:** Common, Draconic, Elvish, Sylvan
 
 ### Class Features
 
@@ -173,14 +173,16 @@ tags:
 
 **Spellcasting:** CHA | Spell Save DC 12 | Spell Attack +4
 **Spell Slots:** 1st Level — 3 slots
-**Prepared:** 3 + oath spells *(player to declare)*
+**Prepared:** 3 + oath spells *(from D&D Beyond, 2026-11-28)*
 
 | Level | Spell | Save/Atk | Time | Range | Components | Duration | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | Cantrip | Toll the Dead | WIS 12 | 1A | 60 ft. | V, S | Instantaneous | High Elf (INT) |
 | 1st | Protection from Evil and Good | — | 1A | Touch | V, S, M | Conc., 10 min. | Oath — always prepared |
 | 1st | Sanctuary | WIS 12 | 1BA | 30 ft. | V, S, M | 1 minute | Oath — always prepared |
-| — | *(3 prepared spells TBD)* | | | | | | |
+| 1st | Command | WIS 12 | 1A | 60 ft. | V | 1 round | Prepared |
+| 1st | Cure Wounds | — | 1A | Touch | V, S | Instantaneous | Prepared; 1d8 + mod healing |
+| 1st | Divine Favor | — | 1BA | Self | V, S | Conc., 1 min. | Prepared; +1d4 radiant on weapon hits |
 
 ### Equipment
 

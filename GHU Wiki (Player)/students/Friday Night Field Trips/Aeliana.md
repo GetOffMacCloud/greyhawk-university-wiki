@@ -169,7 +169,7 @@ tags:
 
 **Spellcasting:** WIS | Spell Save DC 14 | Spell Attack +6
 **Spell Slots:** 1st Level — 4 slots | 2nd Level — 2 slots
-**Prepared:** 7 + domain spells *(player to declare)*
+**Prepared:** 7 + domain spells *(6 chosen on D&D Beyond, 2026-11-28; one more to pick)*
 
 | Level | Spell | Save/Atk | Time | Range | Components | Duration | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -181,7 +181,12 @@ tags:
 | 1st | Faerie Fire | DEX 14 | 1A | 60 ft. | V | Conc., 1 min. | Domain — always prepared |
 | 2nd | Flaming Sphere | DEX 14 | 1A | 60 ft. | V, S, M | Conc., 1 min. | Domain — always prepared |
 | 2nd | Scorching Ray | +6 | 1A | 120 ft. | V, S | Instantaneous | Domain — always prepared |
-| — | *(7 prepared spells TBD)* | | | | | | |
+| 1st | Bless | — | 1A | 30 ft. | V, S, M | Conc., 1 min. | Prepared; +1d4 to attacks and saves, up to 3 creatures |
+| 1st | Command | WIS 14 | 1A | 60 ft. | V | 1 round | Prepared |
+| 1st | Cure Wounds | — | 1A | Touch | V, S | Instantaneous | Prepared; 1d8 + mod healing |
+| 1st | Guiding Bolt | +6 | 1A | 120 ft. | V, S | 1 round | Prepared; 4d6 radiant; next attack on target has advantage |
+| 1st | Healing Word | — | 1BA | 60 ft. | V | Instantaneous | Prepared; 1d4 + WIS healing |
+| 1st | Inflict Wounds | +6 | 1A | Touch | V, S | Instantaneous | Prepared; 3d10 necrotic (melee spell attack) |
 
 ### Equipment
 
