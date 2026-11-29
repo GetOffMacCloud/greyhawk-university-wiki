@@ -1,1 +1,1 @@
-Anything in this folder (and in templates/ or private/) is never published to the wiki. Safe place for GM notes.
+Anything in this folder (and in templates/ or private/) is left out of the built wiki. **It is not private:** this repository is public on GitHub, so anyone can read these files there. Keep GM notes and secrets in the Obsidian vault, not here.

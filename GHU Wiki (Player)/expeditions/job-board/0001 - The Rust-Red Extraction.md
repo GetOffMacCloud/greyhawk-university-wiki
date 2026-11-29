@@ -29,15 +29,14 @@ session_nums: []
 
 ---
 
-**Mission Type:** `INPUT[select(option(📜 Field Thesis), option(⚒️ Civic Project), option(⚔️ Frontier Vigil)):mission_type]`
+**Mission Type:** 📜 Field Thesis
 
-**Current Status:** `INPUT[select(option(🟡 Open), option(🟢 Active), option(✅ Complete), option(❌ Failed), option(🏗️ Improving)):status]`
+**Current Status:** 🏗️ Improving
 
 ---
 
 > [!info] University Credit Reward
-> **600 Credits awarded upon successful completion**, split equally among participating scholars.
-> At a standard 4-person party, that is **150 Credits per student**.
+> **600 Credits per student** upon successful completion.
 > See The Tuition & Leveling Table for full advancement costs and milestones.
 
 ---
@@ -52,15 +51,6 @@ session_nums: []
 
 ---
 
-## 🏗️ Ritterstadt Progress Report
-> [!success] The Living Hamlet Metrics
-> - **New Artisan/NPC Hook:** (e.g., Met a Miller from the East Mark; needs a safe road to relocate.)
-> - **University Library Expansion:** (e.g., Catalogued the 'Sepia Dust' properties.)
-> - **Smithy Metallurgy:** (e.g., Recovered Bog Iron; +1 quality tier unlocked.)
-> - **Town Wealth:** Current Gold Surrendered to University: **0 gp**
-
----
-
 ## 🛡️ The Research Party
 | Character | Class/Level | Dept. Standing |
 | :-------- | :---------- | :------------- |
@@ -69,30 +59,6 @@ session_nums: []
 
 ---
 
-## 🧭 The Expedition Logs
+## 🧭 The Expedition Record
 
-### 🪵 Session 1: The Outward Journey
-- **Hazard Encountered:** (e.g., Sepia Wind / Nomad Toll)
-- **Landmarks Found:** Landmark
-- **Summary:**
-
-### ⚔️ Session 2: The Field Site (Dungeon/Objective)
-- **Key Discovery:**
-- **Research Findings:**
-
-### 🐎 Session 3: The Return & Peer Review
-- **Loot/Data Recovered:**
-- **Transit Time:** 0 days.
-
----
-
-## 🏛️ Post-Action Audit
-- **Gold Surrendered to University:** 
-- **Credits Earned:** 
-- **Expendables Lost:** 
-
----
-
-## 📜 Public Archive (For The Tavern Board)
-> [!tldr] Notes for Future Scholars
-> (A brief, in-character warning or tip for other players traveling to this hex.)
+The Ritterstadt Questers ran this expedition. Their full account of the outward journey, the Waymark interior and the recovery is filed as [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction|Field Report 001 — The Rust-Red Extraction]].

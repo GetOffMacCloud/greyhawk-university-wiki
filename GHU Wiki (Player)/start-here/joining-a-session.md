@@ -1,5 +1,6 @@
 ---
 title: Joining a Session
+draft: true
 tags: [guide]
 ---
 

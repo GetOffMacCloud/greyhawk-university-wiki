@@ -1,5 +1,6 @@
 ---
 title: Campaign Map
+draft: true
 tags: [map]
 ---
 

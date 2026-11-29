@@ -212,9 +212,3 @@ In specific circumstances — deep cover infiltration, desperate situation in hi
 - Interfering with any Iuz operation.
 - Being associated with Heironeous, Pelor, or Furyondy.
 - Demonstrating heroic capability in his territory.
-
-### Iuz as an Antagonist
-
-Iuz is best used by the DM not as a background threat but as an active presence — the Old whose network reaches further than expected, whose agents appear in unlikely places, whose long-term planning occasionally intersects with the party's objectives in ways that create genuine danger. His capacity to be personally present (he does appear in the material world) makes encounters with his direct power uniquely dangerous. He is one of the few villain-antagonists in the Greyhawk setting who has a defined, consistent personality that can be roleplayed — cunning, cruel, patient when patience serves him, viciously impulsive when something offends him.
-
-The Boneheart members are excellent recurring antagonists whose distinct personalities and specializations can create a gallery of memorable villains within his power structure.
