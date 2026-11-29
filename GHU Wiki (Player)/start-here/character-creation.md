@@ -39,6 +39,10 @@ From there, you advance by earning Credits on expeditions and passing a Capstone
 | **Elves** | Rare | [[library/peoples/Elves/High Elves|High Elves]] and [[library/peoples/Elves/Sylvan Elves|Sylvan Elves]] from the Vesve border. A Grey Elf (Faerie) or [[library/peoples/Elves/Valley Elves|Valley Elf]] this far north is a story in itself. The Vesve's Wild Elves (Grugach) do not come to Ritterstadt; a Grugach student has left the family, and the family will not have forgotten. |
 | **Goliaths** | Rare | [[library/peoples/Goliath/Goliaths|Goliath]] mercenaries of the **Yatil Mountaineer** clan hire out to the Perrenland companies and sometimes drift north. The other clans are a long way from home. You may instead play one of the four mountain tribes of the High-Kin: [[library/peoples/Goliath/Glacier-Stalkers|Glacier-Stalker]], [[library/peoples/Goliath/Ash-Walkers|Ash-Walker]], [[library/peoples/Goliath/Stone-Wardens|Stone-Warden]] or [[library/peoples/Goliath/Crag-Hunters|Crag-Hunter]]. |
 | **Half-Elves, Half-Orcs** | Uncommon | [[library/peoples/Half Humans/Half-Elf|Half-elves]] pass easily in Perrenland. A [[library/peoples/Half Humans/Half-Orc|half-orc]] is watched, here as everywhere, but the frontier has less patience for prejudice than the Cantons do: Ritterstadt counts hands, not bloodlines. |
+| **Aasimar** | Very rare | Mortals touched by a celestial power, sometimes within living memory. Perrenland's faithful will want to know whose light you carry; St. Erika's Chapel will want to know whether it is hers. *(Volo's Guide to Monsters.)* |
+| **Aarakocra** | Very rare | [[library/peoples/Aarakocra/Aarakocra|Aarakocra]] of the Crystalmist eyries and the Barrier Peaks, a very long way from home. A flier is priceless to a mapping station and impossible to hide on the high moor. *(Elemental Evil Player's Companion.)* |
+| **Kobolds** | Rare | Kobold warrens burrow under the Clatspurs, and the dwarven holds trap them like vermin. A kobold who enrols has to prove otherwise every day, and Ritterstadt, which counts hands, mostly lets them. *(Volo's Guide to Monsters.)* |
+| **Fairies** | Very rare | Small winged fey out of the Vesve and the Faerie courts behind it, kin in spirit to the Grey Elves. Nobody in Ritterstadt quite believes one is enrolled until it signs the Oath. *(The Wild Beyond the Witchlight.)* |
 
 ## Callings the Frontier Has Work For
 
@@ -80,6 +84,9 @@ Eleven classes may be chosen at character creation; the Artificer is not part of
 
 > [!warning] Not in play
 > Artificer (all) · Eldritch Knight, Echo Knight, Psi Warrior · Way of the Astral Self, Way of the Ascendant Dragon · Circle of Wildfire · Drakewarden, Horizon Walker, Fey Wanderer · Divine Soul, Lunar Sorcery · The Great Old One, The Genie · Bladesinging, Chronurgy, Graviturgy.
+
+> [!note] Grandfathered options
+> A few students enrolled before these lists were set and keep the options on their sheets: **Way of the Astral Self**, **Bladesinging**, **Blade Breaker**, **Astral Elf** and **Eladrin**. They are not open to new characters.
 
 ## Greyhawk Subclasses & Prestige Classes
 
