@@ -1,6 +1,5 @@
 ---
 tags: [university, rules, grants, academic-systems]
-draft: true
 ---
 
 # Research Grants
@@ -31,7 +30,7 @@ To apply for a grant, a student (or party) submits a brief **Grant Proposal** to
 - **How they intend to pursue the deliverable** (approach, method, estimated timeline)
 - **What resources they are requesting** from the stipend
 
-Applications are reviewed by the sponsoring department head (the DM). Multiple parties may apply for the same grant; the DM selects based on qualifications and narrative fit.
+Applications are reviewed by the sponsoring department head. Multiple parties may apply for the same grant; the DM selects based on qualifications and narrative fit.
 
 ---
 
@@ -117,8 +116,9 @@ The deliverable was substantially but not fully accomplished — the core object
 ### ❌ Failure
 The deliverable was not accomplished. The stipend is **not reclaimed** (it was consumed by the expedition) but the student receives no Completion Mark and is **ineligible for grants from the same sponsor for one semester**. A failure is logged in the Conduct Record.
 
-> [!info] **The Incomplete Rule**
-> A grant that is abandoned mid-expedition — not failed in the field, but simply not attempted — is treated as an Incomplete on the student's record. The grant may be re-listed. The stipend must be returned in full. The student is ineligible for grants from any department for one semester.
+> [!info] **Abandoned and Unfinished Grants**
+> A grant that is accepted but never attempted is **withdrawn**: the grant may be re-listed, the stipend must be returned in full, and the student is ineligible for grants from any department for one semester.
+> A grant the party starts but cannot finish in the session is an **Incomplete**, exactly as for any quest (see [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]]): no Completion Mark until it is finished.
 
 ---
 
@@ -151,8 +151,8 @@ Grants may be sponsored by the University's own departments or by external parti
 
 **External Sponsors** (examples):
 - **The City of Greyhawk** — political, diplomatic, or intelligence-related deliverables
-- **The Merchants' Consortium** — trade route mapping, economic investigation
-- **The Temple of [Deity]** — religious site documentation, recovery of sacred objects
+- **The Consortium** (its factor in Ritterstadt is Drunik Runevault) — trade route mapping, economic investigation
+- **A temple or shrine**, such as St. Erika's Chapel — religious site documentation, recovery of sacred objects
 - **Regional Nobles** — security investigation, disputed territory documentation
 - **Private Scholars** — specific research questions or artifact recovery
 
