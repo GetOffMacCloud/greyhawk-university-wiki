@@ -116,7 +116,7 @@ tags:
 **Armor:** Light Armor, Medium Armor, Heavy Armor, Shields *(Heavy Armor from Nature Domain)*
 **Weapons:** Simple Weapons
 **Tools:** None
-**Languages:** Dwarvish, Halfling *(Acolyte background language choices)*
+**Languages:** Common, Dwarvish, Halfling *(Dwarvish and Halfling are her Acolyte background choices)*
 
 ### Spellcasting
 
