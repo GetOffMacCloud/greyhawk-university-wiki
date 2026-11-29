@@ -121,7 +121,7 @@ During his first adventure, Celenin found a Dire Wolf pup. He has tamed it and i
 
 **Armor:** Heavy, Light, Medium, Shields
 **Weapons:** Martial Weapons, Simple Weapons
-**Languages:** Common, Elvish, Giant, Sylvan
+**Languages:** Common, Elvish, Flan, Giant, Sylvan
 
 ### Class Features
 
