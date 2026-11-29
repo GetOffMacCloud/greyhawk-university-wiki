@@ -149,6 +149,7 @@ tags:
 | Javelin | +6 | 1d6+4 piercing | Thrown (30/120), Slow |
 | Javelin (thrown) | +6 | 1d6+4 piercing | Thrown (30/120), Slow |
 | Greatsword | +6 | 2d6+4 slashing | Heavy, Two-Handed, Graze |
+| Trident | +6 | 1d6+4 piercing (1d8+4 two-handed) | Thrown (20/60), Versatile *(Gladiator unusual weapon)* |
 
 ### Equipment
 
@@ -157,6 +158,7 @@ tags:
 | Handaxe | 2 | 4 lb. |
 | Javelin | 4 | 8 lb. |
 | Greatsword | 1 | 6 lb. |
+| Trident | 1 | 4 lb. |
 | Backpack | 1 | 5 lb. |
 | Bedroll | 1 | 7 lb. |
 | Mess Kit | 1 | 1 lb. |
@@ -165,10 +167,13 @@ tags:
 | Tinderbox | 1 | 1 lb. |
 | Torch | 10 | 10 lb. |
 | Waterskin | 1 | 5 lb. |
+| Costume | 1 | 4 lb. |
+| Favor of an admirer *(love letter, lock of hair or trinket)* | 1 | — |
+| Belt pouch | 1 | 1 lb. |
 
-**Total Weight Carried:** 77 lb. | **Carrying Capacity:** 540 lb.
+**Total Weight Carried:** 86 lb. | **Carrying Capacity:** 540 lb.
 
-**Currency:** —
+**Currency:** 15 gp *(Gladiator starting kit, added 2026-11-28; trident chosen as his unusual weapon, a net is the other option)*
 
 ---
 

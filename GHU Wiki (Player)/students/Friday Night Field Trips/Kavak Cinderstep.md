@@ -179,6 +179,7 @@ tags:
 | Greatclub | 1 | 10 lb. |
 | Greatsword | 1 | 6 lb. |
 | Longbow | 1 | 2 lb. |
+| Arrows | 20 | 1 lb. |
 | Backpack | 1 | 5 lb. |
 | Emblem | 1 | — |
 | Bedroll | 1 | 7 lb. |
@@ -188,10 +189,13 @@ tags:
 | Tinderbox | 1 | 1 lb. |
 | Torch | 10 | 10 lb. |
 | Waterskin | 1 | 5 lb. |
+| Clothes, Traveler's | 1 | 4 lb. |
+| Signet of his rank in the order | 1 | — |
+| Belt pouch | 1 | 1 lb. |
 
-**Total Weight Carried:** 132 lb. | **Carrying Capacity:** 540 lb. *(Powerful Build)*
+**Total Weight Carried:** 138 lb. | **Carrying Capacity:** 540 lb. *(Powerful Build)*
 
-**Currency:** —
+**Currency:** 10 gp *(Knight of the Order starting kit and 20 arrows, added 2026-11-28)*
 
 ---
 
