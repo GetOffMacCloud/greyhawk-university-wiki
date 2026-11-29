@@ -102,6 +102,8 @@ As an action, you take on the Summoner's own aspect for **1 minute**:
 
 - You gain a **flying speed of 30 feet**.
 - You are **immune** to the charmed, frightened, grappled, paralyzed, restrained and stunned conditions.
+- **Nothing escapes you.** Creatures within 30 feet of you can't teleport and can't turn invisible. A creature that attempts either wastes the action, and any spell slot or charge spent is expended.
+- **The word turns back.** When you succeed on a saving throw against a spell that targeted only you, you can use your **reaction** to turn that spell back upon its caster, who must succeed on a saving throw against their own spell save DC or suffer its effects.
 - You can use **Rune of Pursuit** without expending a use of Channel Divinity.
 
 Once you use this feature, you can't use it again until you finish a **long rest**.
