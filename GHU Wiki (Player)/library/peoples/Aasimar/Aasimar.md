@@ -6,7 +6,8 @@ ethnicity: Aasimar
 origins: Veluna / Furyondy / The Pale / The Free City of Greyhawk
 primary_stat: Charisma
 secondary_stat: By heritage
-asi: "+2 Cha, +1 by heritage"
+penalty_stat: Intelligence
+asi: "+2 Cha, +1 by heritage, -1 Int"
 speed: 30
 key_trait: Healing Hands / Celestial Resistance
 tags:
@@ -79,7 +80,7 @@ Aasimar make natural paladins, clerics and warlocks of celestial patrons, but th
 
 As an Aasimar, you have the following racial traits.
 
-- **Ability Score Increase.** Your **Charisma** score increases by 2. Your heritage increases one other score by 1.
+- **Ability Score Increase.** Your **Charisma** score increases by 2, and your heritage increases one other score by 1. However, your **Intelligence** decreases by 1 (you were raised to trust the voice before the book).
 - **Age.** Aasimar mature at the same rate as humans, but can live up to 160 years.
 - **Size.** Your size is **Medium**.
 - **Speed.** Your base walking speed is **30 feet**.
