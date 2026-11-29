@@ -133,20 +133,20 @@ tags:
 
 **Sacred Oath: [[start-here/character-options/Oath of Trithereon|Oath of Trithereon]]** — *Summoner of the Triskelion*
 
-*Tenets: Break the Chain · The Right to Answer · Retribution Is Justice · **Never Build the Cage***
+*Tenets: Freedom Is Sacred · Act Without Permission · Finish the Pursuit · Protect the Independent Spirit*
 
 - *Channel Divinity (1/short or long rest):*
-  - **Sunder the Chain** — As an action, touch a willing creature (or yourself). End one of: **charmed, frightened, grappled, paralyzed, restrained**; for 1 minute it has advantage on saves/checks to resist that same condition. *Alternatively:* instantly break one set of **mundane bonds** you touch — manacles, rope, a lock, a collar — regardless of construction.
-  - **The Reckoning** — Bonus action, name a creature within 30 ft; marked for 1 minute. First time each turn you hit it with a melee weapon attack it takes **+1d6 radiant**, or **+1d10** if it has reduced a creature *other than you* to 0 HP in the last minute. *Speak the accounting aloud — an unspoken Reckoning is only a grudge.*
+  - **Free the Mind** — Action. Any number of creatures you can see within 30 ft (yourself included) are freed of **charmed, frightened, grappled, paralyzed or restrained**, and each may use its reaction to move up to its speed without provoking opportunity attacks. Nonmagical bonds on them simply break.
+  - **Rune of Pursuit** — Bonus action, brand a creature within 60 ft for 1 hour. You know its direction within 1 mile and track it without a check; it gains no benefit from being hidden or invisible against you; if it tries to teleport or plane shift within 30 ft of you it must pass a Charisma save (DC 12) or fail; the first time each turn you hit it with a melee weapon attack it takes **+1d8 radiant**. If it drops to 0 HP, re-brand a new target as a bonus action without spending Channel Divinity.
 - *Oath Spells (always prepared, don't count against prepared spells):*
-  - **Compelled Duel** — 1BA, 30 ft, Concentration 1 min. WIS save or disadvantage on attacks against anyone but you; can't move away from you willingly.
+  - **Longstrider** — 1A, Touch, 1 hour. Target's speed increases by 10 ft.
   - **Heroism** — 1A, Touch, Concentration 1 min. Immune to frightened; temp HP equal to CHA mod (+2) each turn.
 
 > [!note] Oath progression ahead of her
-> **5th:** *misty step*, *warding bond* · **7th:** Aura of the Unbound *(charm immunity 10 ft + anti-restraint reaction)* · **9th:** *haste*, *remove curse* · **13th:** *freedom of movement*, *staggering smite* · **15th:** Answer for Answer *(riposte reaction)* · **17th:** *dispel evil and good*, *greater restoration* · **20th:** Aspect of the Summoner. Full text: [[start-here/character-options/Oath of Trithereon|Oath of Trithereon]].
+> **5th:** *misty step*, *warding bond* · **7th:** Aura of the Unbound *(allies within 10 ft can't be charmed or frightened, can't have their speed reduced, and ignore difficult terrain)* · **9th:** *haste*, *remove curse* · **13th:** *dimension door*, *freedom of movement* · **15th:** Unfettered *(advantage on saves against magic; can't be moved or compelled against your will)* · **17th:** *dispel evil and good*, *passwall* · **20th:** Wrath of the Summoner.
 
-> [!warning] Falling — read before 0004
-> This oath does not break through cruelty. It breaks through **Never Build the Cage** — holding a person you could release. **0004 hands her manacles, capturable prisoners, and a vote on what happens to Kurt Beckenhaus.** Every one of those is an oath question. Warn in fiction, never as a gotcha.
+> [!warning] Breaking the oath
+> A Summoner strays by **becoming the thing**: enforcing a law they know to be unjust, obeying an order that harms an innocent, taking service under a tyrannical power, or abandoning a pursuit because it became inconvenient. Atonement is an act, not a rite: she must personally free someone.
 
 > [!question] Level 4 — Ability Score Improvement
 > Level 4 grants an **ASI or a feat**. Per D&D Beyond (checked 2026-11-28): **+2 STR** (18 → 20). The scores above include it.

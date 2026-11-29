@@ -111,9 +111,11 @@ tags:
 
 ### Class Features
 
-**Oath Spells** — You gain oath spells at the paladin levels listed in the Oath of Wee Jas Spells table. See the Sacred Oath class feature for how oath spells work.
+**Oath Spells** — Always prepared: *chill touch* and *spare the dying* (cantrips), *detect magic* and *false life* at 3rd; *blindness/deafness* and *ray of enfeeblement* arrive at 5th.
 
 **Channel Divinity** — When you take this oath at 3rd level, you gain the following two Channel Divinity options. See the Sacred Oath class feature for how Channel Divinity works.
+  - **Ward of the Ruby Sorceress** — Reaction when you or an ally within 30 ft. takes damage from a spell: you and allies within 30 ft. gain resistance to spell damage for rounds equal to your Charisma modifier.
+  - **Guarded Against the Dead** — Action, touch a willing creature: for 24 hours undead have disadvantage on attack rolls against it and on saves against its effects. Ends if it attacks an undead.
 
 **Divine Sense** — The presence of strong evil registers on your senses like a noxious odor, and powerful good rings like heavenly music in your ears. As an action, you can open your awareness to detect such forces.
 
@@ -168,8 +170,8 @@ tags:
 | 1st | Divine Favor | 1 bonus action | Self | V, S | Concentration, up to 1 Minute | Spells (Paladin) |
 | 1st | Protection from Evil and Good | 1 action | Touch | V, S, M (holy water or powdered silver and iron, which the spell consumes) | Concentration, up to 10 Minute | Spells (Paladin) |
 | 1st | Wrathful Smite | 1 bonus action | Self | V | Concentration, up to 1 Minute | Spells (Paladin) |
-| 2nd | Blindness/Deafness | 1 action | 30 ft. | V | 1 Minute | Class Feature Spells |
-| 2nd | Ray of Enfeeblement | 1 action | 60 ft. | V, S | Concentration, up to 1 Minute | Class Feature Spells |
+| 1st | Detect Magic | 1 action (ritual) | Self | V, S | Concentration, up to 10 Minutes | Class Feature Spells |
+| 1st | False Life | 1 action | Self | V, S, M (a small amount of alcohol or distilled spirits) | 1 Hour | Class Feature Spells |
 
 ### Equipment
 
