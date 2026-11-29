@@ -1,21 +1,20 @@
 ---
-description: "Field Thesis #0001 — The Rust-Red Extraction. A University-sanctioned expedition into the Sepia Uplands for the Ritterstadt Irregulars."
+description: "Field Thesis #0001 — The Rust-Red Extraction. A University-sanctioned expedition into the Sepia Uplands run by the Ritterstadt Questers."
 adventure_num: "0001"
 mission_type: 📜 Field Thesis
-status: 🏗️ Improving
+status: ✅ Complete
 target_region:
   - Sepia Uplands
 lead_liaison:
   - Drunik Runevault
-date_started: 0576-04-08
-gold_earned: 0
+date_started: 0576-Planting-15
 university_credits: 600
-days_in_wild: 0
+days_in_wild: 5
 danger_level: 2
 tags:
   - west-marches
   - ritterstadt
-  - development
+  - complete
 arc: "The Wachturm Arc"
 arc_code: "WT-01"
 session_nums: []
@@ -31,31 +30,20 @@ session_nums: []
 
 **Mission Type:** 📜 Field Thesis
 
-**Current Status:** 🏗️ Improving
+**Current Status:** ✅ Complete
 
 ---
 
 > [!info] University Credit Reward
 > **600 Credits per student** upon successful completion.
-> See The Tuition & Leveling Table for full advancement costs and milestones.
-
----
-
-## 🎒 The University Supply & Personal Gear
-*Items loaned by Greyhawk University (Consumables).*
-
-| Loaned Item | Qty | Used? | Personal Signature Gear |
-| :--- | :--- | :--- | :--- |
-| Potion of Healing | 2 | [ ] | Greataxe of the Hart |
-| Scroll of Identify | 1 | [ ] | Dwarven Plate |
+> See [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]] for full advancement costs and milestones.
 
 ---
 
 ## 🛡️ The Research Party
-| Character | Class/Level | Dept. Standing |
-| :-------- | :---------- | :------------- |
-| Bethany McCockin-Simmons | 3 | +10 |
-| Tob | | +10 |
+Run by the Ritterstadt Questers, six Freshmen at Level 3: [[students/Ritterstadt Questers/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], Bromm StoneWarden, [[students/Friday Night Field Trips/Felix Fleetfoot|Felix Fleetfoot]], Flora Gibson, [[students/Ritterstadt Questers/Rowena Ithilbrook|Rowena Ithilbrook]] and [[students/Ritterstadt Questers/Tuldrim Hammerfall|Tuldrim Hammerfall]]. Five days in the field; 600 Credits to each student.
+
+The assets lent, found and turned in are listed in the field report's ledger.
 
 ---
 

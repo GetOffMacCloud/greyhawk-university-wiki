@@ -3,12 +3,32 @@ title: Character Creation
 tags: [guide]
 ---
 
-In the cold frontier of the Northern Sepia, characters are as much the product of geography and survival as of lineage and training. The full list of what you may build from — every permitted race, class, subclass, background and house rule — lives in the **Character Gazetteer**, which is shared by every table in the setting. This section covers only what is different about Ritterstadt: who is common here, who is rare, and which callings the frontier actually has work for.
+In the cold frontier of the Northern Sepia, characters are as much the product of geography and survival as of lineage and training. This page has everything you need to build a student: how to make a Freshman, who is common here and who is rare, which callings the frontier has work for, and every permitted class, subclass and background.
 
 > [!important] Rules reminder
-> 2014 rules only. No feats. If a subclass is not in the Character Gazetteer, it is not in play, and the options marked ⚠ there need the DM's approval before you bring them north.
+> 2014 rules only. No feats: you can raise ability scores to a maximum of **24** (Constitution **20**). No firearms. The full table rules are in [[start-here/rules/Campaign House Rules|Campaign House Rules]]. If an option is not on this page, it is not in play, and the options marked ⚠ need the DM's approval before you bring them north.
 
-### Peoples of the Northern Frontier
+## Building a Freshman
+
+Every student arrives at the Ritterstadt Field Station as a **Freshman at 3rd level**, undeclared, free to attend lectures in any department.
+
+1. **Set your ability scores** with the table's **base-10 point buy**: every score starts at **10**, and you have **27 points** to spend. Before racial bonuses, no score may go above 17 or below 10.
+
+   | Score | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+   |---|---|---|---|---|---|---|---|---|
+   | **Cost** | 0 | 1 | 2 | 3 | 4 | 5 | 7 | 9 |
+
+   This is the Player's Handbook point buy with +2 added to every score. Then add your racial bonuses.
+2. **Choose your people and heritage.** Pick a people from the table below and open its Library page. Each one ends with a **heritage** choice (a clan, lineage or upbringing) that grants a proficiency or trait on top of the standard racial traits. Write the heritage on your sheet; it is part of your character.
+3. **Choose a class and subclass** from *Permitted Classes & Subclasses* below, or a Greyhawk subclass in its place. You choose your subclass at character creation, since you start at 3rd level. Warlocks are not available at creation.
+4. **Choose a background:** any 2014 Player's Handbook background, or one of the five Greyhawk backgrounds.
+5. **Take your starting equipment:** your class's starting equipment and your background's equipment and coin, as written. Cold-weather gear is mandatory kit north of Kottsmort (see [[start-here/house-rules|House Rules]]).
+6. **Build the sheet on D&D Beyond** and send the DM the link. Your page in the [[students/index|Student Ledger]] is built from it, and it is updated from it as you level.
+7. **Think about your Major.** You declare a Major at 4th level, when you pass your first Capstone, and you name it on a *Declaration of Intent* before you sit. Until then you can shop around. You may also join one student organisation at any time.
+
+From there, you advance by earning Credits on expeditions and passing a Capstone each year; see [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]]. The University gives you each expedition's consumables, and the [[start-here/house-rules|House Rules]] cover the cold, the bogs and what to do with Bloom Crystals.
+
+## Peoples of the Northern Frontier
 
 | People | On the frontier | Notes for Ritterstadt |
 |---|---|---|
@@ -17,17 +37,17 @@ In the cold frontier of the Northern Sepia, characters are as much the product o
 | **Gnomes** | Significant | [[library/peoples/Gnomes/Rock Gnomes|Rock Gnomes]] prospect the eastern valleys; a few [[library/peoples/Gnomes/Deep Gnomes (Svirfneblin)|Svirfneblin]] come up through the Clatspur deeps. |
 | **Halflings** | Uncommon | [[library/peoples/Halflings/Lightfoot|Lightfoot]] and [[library/peoples/Halflings/Tallfellow|Tallfellow]] communities on the warm valley floors; [[library/peoples/Halflings/Stout|Stout]] halflings among the dwarves. |
 | **Elves** | Rare | [[library/peoples/Elves/High Elves|High Elves]] and [[library/peoples/Elves/Sylvan Elves|Sylvan Elves]] from the Vesve border. A Grey Elf (Faerie) or [[library/peoples/Elves/Valley Elves|Valley Elf]] this far north is a story in itself. The Vesve's Wild Elves (Grugach) do not come to Ritterstadt; a Grugach student has left the family, and the family will not have forgotten. |
-| **Goliaths** | Rare | [[library/peoples/Goliath/Goliaths|Goliath]] mercenaries of the **Yatil Mountaineer** clan hire out to the Perrenland companies and sometimes drift north. The other clans are a long way from home. |
+| **Goliaths** | Rare | [[library/peoples/Goliath/Goliaths|Goliath]] mercenaries of the **Yatil Mountaineer** clan hire out to the Perrenland companies and sometimes drift north. The other clans are a long way from home. You may instead play one of the four mountain tribes of the High-Kin: [[library/peoples/Goliath/Glacier-Stalkers|Glacier-Stalker]], [[library/peoples/Goliath/Ash-Walkers|Ash-Walker]], [[library/peoples/Goliath/Stone-Wardens|Stone-Warden]] or [[library/peoples/Goliath/Crag-Hunters|Crag-Hunter]]. |
 | **Half-Elves, Half-Orcs** | Uncommon | [[library/peoples/Half Humans/Half-Elf|Half-elves]] pass easily in Perrenland. A [[library/peoples/Half Humans/Half-Orc|half-orc]] is watched, here as everywhere, but the frontier has less patience for prejudice than the Cantons do: Ritterstadt counts hands, not bloodlines. |
 
-### Callings the Frontier Has Work For
+## Callings the Frontier Has Work For
 
 Magic is rare, dangerous, and viewed with bone-deep suspicion by the common folk of the Sepia Uplands, whose grandparents grew up in the shadow of what magic can do to a continent. Steel, woodcraft and a strong back are understood. Every permitted class is playable here; these are the ones the Sepia itself seems to produce.
 
 - **Barbarians** come out of Wolf Nomad warrior culture or the brutal survival logic of the Quag Mire margin. The Uirtag Badger and the Thillonrian Berserker are the local traditions; Zealots are sometimes consecrated by the Old Faith druids as living embodiments of Ehlonna's or Beory's wrath against whatever is fouling the north.
 - **Fighters** of the Battle Master and Champion kind are the frontier's backbone: pragmatic, tactical, and trained to survive ambushes on open moor. A Cavalier or a Banneret of Holy Shielding is a Shield Lands exile who followed trouble north. The Furyondian Crusader shield-wall is the other tradition the dwarves respect.
-- **Rangers** are the single most useful thing Ritterstadt can recruit. Gloom Stalkers for the Bloom-darkened margin, Monster Slayers with undead experience, and the Wolf Sentinels and Mist Walkers of the northern forests.
-- **Druids** are rooted in the Old Faith of the Flan, the living theological tradition of the Sepia Uplands. Land druids here are Moor or Arctic specialists; Moon druids serve the enclave at Ehlonna's Mount as shape-shifting scouts. The Circle of Winter has a professional interest in the Bloom.
+- **Rangers** are the single most useful thing Ritterstadt can recruit. Gloom Stalkers for the dark of the bog margin, Monster Slayers with undead experience, and the Wolf Sentinels and Mist Walkers of the northern forests.
+- **Druids** are rooted in the Old Faith of the Flan, the living theological tradition of the Sepia Uplands. Land druids here are Moor or Arctic specialists; Moon druids serve the enclave at Ehlonna's Mount as shape-shifting scouts. The Circle of Winter has a professional interest in what the Blackfrost Bloom left behind.
 - **Clerics** of St. Cuthbert (Order) are the pragmatic spine of Perrenlander civic faith; Grave clerics of Wee Jas study what the Quag Mires produce; Life clerics of Pelor or Ehlonna keep students alive; Knowledge clerics of Boccob are University-aligned almost by definition.
 - **Paladins** of the Watchers oath are uniquely at home here: they are mandated to guard against planar leaks and fiendish incursions, and the Quag Mires are exactly that kind of thin-boundary country. Of the Greyhawk oaths, St. Cuthbert, Pelor and Beory are the ones the frontier recognizes.
 - **Rogues** of the Inquisitive kind serve as agents for the Cantons or, more quietly, as the University's intelligence arm in the field. Masterminds in this region are frequently former Scarlet Brotherhood-adjacent operatives who have changed allegiances at least once.
@@ -37,9 +57,9 @@ Magic is rare, dangerous, and viewed with bone-deep suspicion by the common folk
 - **Warlocks** are not chosen; they are made. Nobody enrolls at Ritterstadt as a warlock. If the bog's collective dead, an aspect of Iuz, or whatever is interested in the Fiend's Embrace decides to make an offer to a student in the field, the DM will make it, and the price will be part of the story.
 - **Bards** of the College of Lore serve as living archives of a region with very few written records; Valor bards sometimes travel with the nomad bands as memory-keepers for cultures that distrust writing.
 
-### Permitted Classes & Subclasses
+## Permitted Classes & Subclasses
 
-Eleven classes may be chosen at character creation; the Artificer is not part of our Greyhawk, and the **Warlock is a DM-given class** that only enters play when the DM offers a pact. Every subclass below is the **2014** version. Options marked ⚠ exist in the world but need the DM's approval before you bring one to the table. Anything not listed here is not in play. The master copy, with the full reasoning, is Permitted Classes & Subclasses.
+Eleven classes may be chosen at character creation; the Artificer is not part of our Greyhawk, and the **Warlock is a DM-given class** that only enters play when the DM offers a pact. Every subclass below is the **2014** version. Options marked ⚠ exist in the world but need the DM's approval before you bring one to the table. Anything not listed here is not in play.
 
 **Book key:** PHB = Player's Handbook (2014) · DMG = Dungeon Master's Guide (2014) · SCAG = Sword Coast Adventurer's Guide · XGE = Xanathar's Guide to Everything · TCE = Tasha's Cauldron of Everything · GGR = Guildmasters' Guide to Ravnica · MOT = Mythic Odysseys of Theros · VRGR = Van Richten's Guide to Ravenloft · BGG = Bigby Presents: Glory of the Giants
 
@@ -61,9 +81,9 @@ Eleven classes may be chosen at character creation; the Artificer is not part of
 > [!warning] Not in play
 > Artificer (all) · Eldritch Knight, Echo Knight, Psi Warrior · Way of the Astral Self, Way of the Ascendant Dragon · Circle of Wildfire · Drakewarden, Horizon Walker, Fey Wanderer · Divine Soul, Lunar Sorcery · The Great Old One, The Genie · Bladesinging, Chronurgy, Graviturgy.
 
-### Greyhawk Subclasses & Prestige Classes
+## Greyhawk Subclasses & Prestige Classes
 
-These are built for the Flanaess and may be taken in place of any official subclass. Full write-ups are in _MOC - Rules & Classes. **Race-locked** options are marked; subclasses serving evil powers are marked ⚠ and need the DM's approval.
+These are built for the Flanaess and may be taken in place of any official subclass. Ask the DM for the full write-up of any you're considering. **Race-locked** options are marked; subclasses serving evil powers are marked ⚠ and need the DM's approval.
 
 | Class | Greyhawk subclasses |
 |---|---|
@@ -76,8 +96,16 @@ These are built for the Flanaess and may be taken in place of any official subcl
 | **Ranger** | Baklunish Plains Shepherd · Defenders of Greenkeep · Dreadwalkers of Keoland · Giant Slayer of Geoff · Harbingers from the North · Justicar Conclave · Olman Smoke Warriors · Rhennee Sea Rovers · Spirit Guides of the Rovers · Warriors of the Huntress · Watchers of the Adri · Wolf Sentinels · Iuz's Huntsmen ⚠ · Stonefist Reavers ⚠ |
 | **Rogue** | Baklunish Mystic · Beggar's Union Member · Flan Stalker · Guild Spy · Iron League Scout · Oeridian Blades · Rhennee Emissaries · Rovers of the Azure Sea · Tenha Freedom Fighter · Thieves Guild Thug |
 
-**Prestige classes** are elite orders entered at **character level 10**, replacing base-class advancement for levels 11–15. See the Prestige Classes hub. Knightly and martial orders: Knights of Holy Shielding, Knights of the Hart, Knights of the Watch, Knight Protectors, Knights of Luna, Saphis of Zeif, Farises of Tusmit, Red Blades of Shar, Zealot of Pholtus, Imperial Guard of Aerdy, Ranger Knights of the Gnarley Forest. Druidic and wilderness orders: Wolf Nomad Pack Leader, Old Mare of the Paynims, Sea of Dust Diver, Mist Walkers of the Burneal, Dark Druid Circle *(never Good)*. Dark orders ⚠: Arms of Hextor, Knights of Doom, Knights of the Horn, Scarlet Brotherhood Agent, Iuzian Spooks, Black Riders of the Tiger Nomads.
+**Prestige classes** are a post-graduate path: elite orders a character may join at **character level 10**, replacing base-class advancement for levels 11–15. They lie beyond the University's Fellowship (Level 7) and are **not yet built** for this campaign; the orders below are the ones planned. Knightly and martial orders: Knights of Holy Shielding, Knights of the Hart, Knights of the Watch, Knight Protectors, Knights of Luna, Saphis of Zeif, Farises of Tusmit, Red Blades of Shar, Zealot of Pholtus, Imperial Guard of Aerdy, Ranger Knights of the Gnarley Forest. Druidic and wilderness orders: Wolf Nomad Pack Leader, Old Mare of the Paynims, Sea of Dust Diver, Mist Walkers of the Burneal, Dark Druid Circle *(never Good)*. Dark orders ⚠: Arms of Hextor, Knights of Doom, Knights of the Horn, Scarlet Brotherhood Agent, Iuzian Spooks, Black Riders of the Tiger Nomads.
 
-### Backgrounds
+## Backgrounds
 
-All 2014 Player's Handbook backgrounds are permitted. Five Greyhawk backgrounds tie you to a corner of the Flanaess: Baklunish Caravaneer (Ket, Tusmit), Marcher Scout (Gran March, Keoland, Geoff), Sentinel of the Velverdyva (Furyondy, Veluna), Ulek Trade-Smith (the Ulek States) and Yatil Mountaineer (Perrenland, the Yatils). The last is the natural choice for a Ritterstadt student.
+All 2014 Player's Handbook backgrounds are permitted. Five Greyhawk backgrounds tie you to a corner of the Flanaess:
+
+- **Baklunish Caravaneer**: master of the Bramm Passes and Yatil trade roads *(Ket, Tusmit)*
+- **Marcher Scout**: trained in the Knights of the Watch traditions *(Gran March, Keoland, Geoff)*
+- **Sentinel of the Velverdyva**: raised watching the Horned Society and Iuz frontier *(Furyondy, Veluna)*
+- **Ulek Trade-Smith**: dwarf, elf and human forge and contract culture *(the Ulek States)*
+- **Yatil Mountaineer**: peak guide or mountain-hold guardian *(Perrenland, the Yatils)*. The natural choice for a Ritterstadt student, and not the same thing as the goliath clan of the same name.
+
+Ask the DM for the full write-up of any Greyhawk background you're considering.

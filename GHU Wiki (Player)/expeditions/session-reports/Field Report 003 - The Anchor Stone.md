@@ -4,7 +4,6 @@ description: The Ritterstadt Questers' return to the Flan Waymark as repairers r
 tags:
   - field-report
   - ritterstadt
-draft: true
 ---
 
 ![[Field Report — 0003 The Anchor Stone_Page_1.png]]

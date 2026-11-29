@@ -2,13 +2,13 @@
 description: "Contract #0002 — Cold Trails. Livestock vanishing north of Ritterstadt. Ritter Konrad is paying for answers — and for whatever is making them disappear."
 adventure_num: "0002"
 mission_type: "⚔️ Frontier Vigil"
-status: "🟡 Open"
+status: "✅ Complete"
 type: Expedition
 target_region:
   - Sepia Uplands
   - Northern Pass
-lead_liaison: "[[Greyhawk University/05. The Hamlet of Ritterstadt/Town NPCs/Ritter Konrad von Eisfeld|Ritter Konrad von Eisfeld]]"
-date_posted: 0576-10-12
+lead_liaison: "Ritter Konrad von Eisfeld"
+date_posted: 0576-Harvester-12
 danger_level: 1
 university_credits: 320
 tags:
@@ -21,7 +21,7 @@ session_nums: []
 ---
 
 # 📌 Contract #0002 — Cold Trails
-**Posted by:** [[people/townsfolk/Ritter Konrad von Eisfeld]] | **Date:** 0576-10-12 C.Y.
+**Posted by:** [[people/townsfolk/Ritter Konrad von Eisfeld]] | **Date:** 12 Harvester 576 C.Y.
 **Danger Rating:** 1 / 5 | **Mission Type:** ⚔️ Frontier Vigil
 
 ---
@@ -43,8 +43,9 @@ session_nums: []
 > [!info] University Credit Reward
 > **320 Credits awarded upon successful completion**, split equally among participating scholars.
 > At a standard 4-person party, that is **80 Credits per student**.
+> *This contract was posted and paid under the old pooled rates. Under the rules set on 2026-11-16, every quest pays per student.*
 > Any gold paid by Ritter Konrad is surrendered to the University upon return and converted to Credits at the standard rate.
-> See The Tuition & Leveling Table for full advancement costs and milestones.
+> See [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]] for full advancement costs and milestones.
 
 ---
 
@@ -54,4 +55,4 @@ session_nums: []
 ---
 
 > [!tldr] Notes from Past Expeditions
-> *No party has taken this contract yet. Be the first to file a report.*
+> *Taken by the Ritterstadt Questers in Harvester 576: [[students/Ritterstadt Questers/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], [[students/Ritterstadt Questers/Celenin of the Phostwood|Celenin of the Phostwood]], [[students/Ritterstadt Questers/Fennel Bramblewick|Fennel Bramblewick]], [[students/Ritterstadt Questers/Phin Phicer Frice|Phin Phicer Frice]] and [[students/Ritterstadt Questers/Rowena Ithilbrook|Rowena Ithilbrook]]. The displaced wolf pack was destroyed at the den mouth, and Dietrich Hammerschlag's effects came home. Read their account in [[expeditions/session-reports/Field Report 002 - Cold Trails|Field Report 002 — Cold Trails]].*

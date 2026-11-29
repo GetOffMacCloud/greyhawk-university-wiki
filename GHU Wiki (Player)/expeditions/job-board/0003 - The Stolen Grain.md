@@ -7,10 +7,10 @@ type: Expedition
 target_region:
   - Ritterstadt
   - Sepia Uplands
-lead_liaison: "[[Greyhawk University/05. The Hamlet of Ritterstadt/Town NPCs/Vogt Ruprecht Ackermann|Vogt Ruprecht Ackermann]]"
-date_posted: 0576-10-14
+lead_liaison: "Vogt Ruprecht Ackermann"
+date_posted: 0576-Harvester-14
 danger_level: 1
-university_credits: 260
+university_credits: 300
 tags:
   - west-marches
   - ritterstadt
@@ -21,7 +21,7 @@ session_nums: []
 ---
 
 # 📌 Contract #0003 — The Stolen Grain
-**Posted by:** [[people/townsfolk/Vogt Ruprecht Ackermann]] | **Date:** 0576-10-14 C.Y.
+**Posted by:** [[people/townsfolk/Vogt Ruprecht Ackermann]] | **Date:** 14 Harvester 576 C.Y.
 **Danger Rating:** 1 / 5 | **Mission Type:** ⚒️ Civic Project
 
 ---
@@ -33,7 +33,7 @@ session_nums: []
 
 ---
 
-**University Credit Reward:** 260 Credits depending on the resolution
+**University Credit Reward:** 300 Credits per student upon verified resolution
 **Contact:** [[people/townsfolk/Vogt Ruprecht Ackermann]] at the Vogt's Office
 **Party Size:** 2–4 recommended
 **Estimated Duration:** 1–2 field sessions
@@ -41,9 +41,8 @@ session_nums: []
 ---
 
 > [!info] University Credit Reward
-> **Up to 260 Credits awarded upon successful completion**, split equally among participating scholars.
-> At a standard 4-person party, that is **up to 65 Credits per student**. Partial credit may be awarded at DM discretion — a quiet, clean resolution earns full credit; a public accusation or escalation may reduce it.
-> See The Tuition & Leveling Table for full advancement costs and milestones.
+> **300 Credits per student upon successful completion.** A quiet, clean resolution earns the full award; a public accusation or escalation may cut it to a partial (50–75%).
+> See [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]] for full advancement costs and milestones.
 
 ---
 

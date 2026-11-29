@@ -10,5 +10,6 @@ This is an open-world, West Marches style campaign: there is no fixed party. Pla
 
 - [[start-here/The World of Greyhawk|The World of Greyhawk]]: the setting in brief
 - [[start-here/character-creation|Character Creation]]
-- [[start-here/house-rules|House Rules]]
+- [[start-here/house-rules|House Rules]] and the shared [[start-here/rules/Campaign House Rules|Campaign House Rules]]
+- [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]]: Credits, Capstones and levelling up
 - [[start-here/using-this-wiki|Using This Wiki]]

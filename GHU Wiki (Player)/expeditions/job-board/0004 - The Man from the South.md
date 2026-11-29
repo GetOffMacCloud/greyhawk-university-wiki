@@ -2,12 +2,12 @@
 description: "Contract #0004 — The Man from the South. A southern stranger has arrived in Ritterstadt asking pointed questions. Lotte Kesselring wants to know who he is — and who sent him."
 adventure_num: "0004"
 mission_type: "🕵️ Civic Investigation"
-status: "🟡 Open"
+status: "✅ Complete"
 type: Expedition
 target_region:
   - Ritterstadt
-lead_liaison: "[[Greyhawk University/05. The Hamlet of Ritterstadt/Town NPCs/Lotte Kesselring|Lotte Kesselring]]"
-date_posted: 0576-10-16
+lead_liaison: "Lotte Kesselring"
+date_posted: 0576-Harvester-16
 danger_level: 2
 university_credits: 600
 tags:
@@ -20,7 +20,7 @@ session_nums: []
 ---
 
 # 📌 Contract #0004 — The Man from the South
-**Posted by:** [[people/townsfolk/Lotte Kesselring]] | **Date:** 0576-10-16 C.Y.
+**Posted by:** [[people/townsfolk/Lotte Kesselring]] | **Date:** 16 Harvester 576 C.Y.
 **Danger Rating:** 2 / 5 | **Mission Type:** 🕵️ Civic Investigation
 
 ---
@@ -34,7 +34,7 @@ session_nums: []
 
 ---
 
-**University Credit Reward:** 600 Credits upon verified resolution
+**University Credit Reward:** 600 Credits per student upon verified resolution
 **Contact:** [[people/townsfolk/Lotte Kesselring]] at the Grey Wolf common room — evenings
 **Party Size:** 2–4 scholars recommended
 **Estimated Duration:** 2–3 field sessions
@@ -42,10 +42,9 @@ session_nums: []
 ---
 
 > [!info] University Credit Reward
-> **600 Credits awarded upon successful completion**, split equally among participating scholars.
-> At a standard 4-person party, that is **150 Credits per student** — 15% of the tuition required to advance to Sophomore Year.
+> **600 Credits per student upon successful completion.**
 > Credit award scales with the quality of the resolution. A clean outcome with minimal collateral damage to village relationships earns the full amount; a partial or destabilizing resolution may earn less at DM discretion.
-> See The Tuition & Leveling Table for full advancement costs and milestones.
+> See [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]] for full advancement costs and milestones.
 
 ---
 
@@ -55,4 +54,4 @@ session_nums: []
 ---
 
 > [!tldr] Notes from Past Expeditions
-> *No party has taken this contract yet. Be the first to file a report.*
+> *Taken by the Ritterstadt Questers on 22–24 Harvester 576: [[students/Ritterstadt Questers/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], [[students/Ritterstadt Questers/Celenin of the Phostwood|Celenin of the Phostwood]], [[students/Ritterstadt Questers/Fennel Bramblewick|Fennel Bramblewick]], [[students/Ritterstadt Questers/Rowena Ithilbrook|Rowena Ithilbrook]], [[students/Ritterstadt Questers/Tuldrim Hammerfall|Tuldrim Hammerfall]] and Bromm StoneWarden. The hired crew out of Traft was destroyed; the contract was credited as a partial resolution, 450 Credits to each student. Read their account in [[expeditions/session-reports/Field Report 004 - The Man from the South|Field Report 004 — The Man from the South]].*

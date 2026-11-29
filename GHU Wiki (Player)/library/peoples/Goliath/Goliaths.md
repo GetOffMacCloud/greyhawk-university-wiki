@@ -96,4 +96,15 @@ As a Goliath, you have the following racial traits.
 
 ---
 
+## The Four Tribes of the High-Kin
+
+Not every goliath is a lowland half-ogre. In the highest ranges, goliaths tell an older story: that the *High-Kin* were one people, bred from giants and the first mountain tribes, who broke into four tribes after the Twin Cataclysms. A goliath may be played as one of these four tribes **instead of** using the Goliath traits and clan heritage above. Each tribe has its own ability scores, traits and heritage choice:
+
+- [[library/peoples/Goliath/Glacier-Stalkers|Glacier-Stalkers]]: the icy peaks of the Crystalmist Mountains and the Jotens.
+- [[library/peoples/Goliath/Ash-Walkers|Ash-Walkers]]: the volcanic Hellfurnaces.
+- [[library/peoples/Goliath/Stone-Wardens|Stone-Wardens]]: the Lortmil Mountains and the Good Hills.
+- [[library/peoples/Goliath/Crag-Hunters|Crag-Hunters]]: the Griff Mountains and the Pale.
+
+---
+
 

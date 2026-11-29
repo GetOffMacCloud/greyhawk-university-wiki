@@ -7,7 +7,7 @@ type: Expedition
 target_region:
   - The Sepia Verge (south road)
 lead_liaison: "[[Drunik Runevault]]"
-date_posted: 0576-11-19
+date_posted: 0576-Patchwall
 danger_level: 2
 university_credits: 300
 tags:
@@ -20,7 +20,7 @@ session_nums: []
 ---
 
 # 📌 Contract #0005 — The Timber Run
-**Posted by:** [[people/townsfolk/Drunik Runevault]] | **Date:** 0576-11-19 C.Y.
+**Posted by:** [[people/townsfolk/Drunik Runevault]] | **Date:** Patchwall 576 C.Y.
 **Danger Rating:** 2 / 5 | **Mission Type:** ⚒️ Civic Project
 
 ---

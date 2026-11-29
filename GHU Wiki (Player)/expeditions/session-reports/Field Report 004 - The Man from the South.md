@@ -4,7 +4,6 @@ description: A burglary in the Ritterstadt Guardhouse that turned out to be proc
 tags:
   - field-report
   - ritterstadt
-draft: true
 ---
 
 ![[Field Report — 0004 The Man from the South_Page_1.png]]

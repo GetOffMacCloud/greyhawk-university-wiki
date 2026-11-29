@@ -7,7 +7,7 @@ type: Expedition
 target_region:
   - Ochre Escarpment
 lead_liaison: "[[Sigmund Holt]]"
-date_posted: 0576-11-19
+date_posted: 0576-Patchwall
 danger_level: 3
 university_credits: 300
 tags:
@@ -20,7 +20,7 @@ session_nums: []
 ---
 
 # 📌 Contract #0006 — The Survey Line
-**Posted by:** [[people/townsfolk/Sigmund Holt]] | **Date:** 0576-11-19 C.Y.
+**Posted by:** [[people/townsfolk/Sigmund Holt]] | **Date:** Patchwall 576 C.Y.
 **Danger Rating:** 3 / 5 | **Mission Type:** ⚔️ Frontier Vigil
 
 ---

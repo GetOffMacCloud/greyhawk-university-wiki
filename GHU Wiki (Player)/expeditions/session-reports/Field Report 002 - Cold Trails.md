@@ -4,7 +4,6 @@ description: The Ritterstadt Questers' winter contract on the northern pass, the
 tags:
   - field-report
   - ritterstadt
-draft: true
 ---
 
 ![[Field Report — 0002 Cold Trails_Page_1.png]]

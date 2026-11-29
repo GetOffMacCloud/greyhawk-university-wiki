@@ -77,7 +77,7 @@ The year is **364 days long**, divided into twelve months of 28 days each. Betwe
 | **Richfest** | Midsummer | The longest days; dedicated to **Pelor** (The Sun). |
 | **Brewfest** | Harvest | The most raucous festival; testing the year's ale. A time of communal relief. |
 
-The current date is the **12th of Planting, 576 CY** — early summer by the calendar, but the Blackfrost Bloom has pushed temperatures three weeks behind seasonal norms. Expect frost at night.
+As of the latest [[herald/index|Ritterstadt Free Press]], the date is the **3rd of Ready'reat, 576 CY**: late autumn, with winter closing on the Sepia Uplands. The Blackfrost Bloom that held back the spring spent itself in Wealsun, but the northern frontier is cold enough without it. The calendar moves with play, so check the newest issue for the current date.
 
 See **[[library/calendar|The Calendar and Festivals]]** for the full twelve-month structure and month names.
 
