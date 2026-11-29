@@ -6,7 +6,8 @@ ethnicity: Fairy
 origins: Celene / The Welkwood / The Gnarley Forest / The Vesve Forest
 primary_stat: Dexterity
 secondary_stat: Charisma
-asi: "+2 Dex, +1 Cha"
+penalty_stat: Strength
+asi: "+2 Dex, +1 Cha, -1 Str"
 speed: 30
 key_trait: Flight / Fairy Magic
 tags:
@@ -79,7 +80,7 @@ Fairies fight from the air and with magic. **Flight** lets them scout, reach and
 
 As a Fairy, you have the following racial traits.
 
-- **Ability Score Increase.** Your **Dexterity** score increases by 2, and your **Charisma** score increases by 1.
+- **Ability Score Increase.** Your **Dexterity** score increases by 2, and your **Charisma** score increases by 1. However, your **Strength** decreases by 1 (you are, after all, about the size of a large cat).
 - **Creature Type.** You are a **Fey**.
 - **Age.** Fairies mature by about 20 and can live for several centuries.
 - **Size.** Your size is **Small**.
