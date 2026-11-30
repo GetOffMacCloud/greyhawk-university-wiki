@@ -37,7 +37,7 @@ You will probably not go there. Its influence reaches you through mission briefs
 
 The Cantons are a loose confederation of semi-autonomous city-states united by elected leadership and a strong tradition of not letting any one authority get too powerful. This works well for them in their heartlands. It means the frontier has no effective government at all.
 
-**Practical implication:** You cannot appeal to Perrenland for help. You cannot invoke Perrenlander law. You cannot call for a garrison. What you have is Ritterstadt's eleven-soldier guardhouse, and whatever you bring to the problem yourself.
+**Practical implication:** You cannot appeal to Perrenland for help. You cannot invoke Perrenlander law. You cannot call for a garrison. What you have is Ritterstadt's guardhouse (a Hauptmann and seven soldiers at midsummer 576), and whatever you bring to the problem yourself.
 
 ---
 

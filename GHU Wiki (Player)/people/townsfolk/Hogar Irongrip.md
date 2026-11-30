@@ -6,21 +6,21 @@ tags: [ritterstadt, npc, player-facing]
 
 ![[Hogar_Irongrip.png|300]]
 
-*Mountain Dwarf · Blacksmith's Apprentice (acting) · The Iron Anvil, Ritterstadt*
+*Mountain Dwarf · Master of the Forge · The University Forge, Forge Row, Ritterstadt*
 
-Hogar is currently the only person operating The Iron Anvil, and everyone in the village knows why: his master, Brakken Hammer-Fall, went missing three weeks ago. Hogar keeps the fires lit and handles the hamlet's basic tool repair, sharpening, and simple metalwork — competently, if nervously.
+Hogar Irongrip has been Master of the University Forge since 574 CY. It is the larger and louder of Ritterstadt's two forges: two hearths and a water-driven trip-hammer under one long roof on Forge Row, turning out the expeditions' arms and armour and the garrison's spears. The village Smithy, with its plowshares and hinges, belongs to [[people/townsfolk/Brunhilde Hammerschlag|Bruni Hammerschlag]], and the two forges keep to their own trades.
 
-A young dwarf with a thin, poorly-braided beard and a leather apron several sizes too large (it was Brakken's). His hands are steadier when he's working than when he isn't. He mumbles the steps of smithing out loud to remember them — *"heat to orange, not yellow — Brakken said orange"* — and quotes his master like scripture.
+Young for a master, with a short, unkempt beard and the wide, fixed stare of someone listening to the metal. He is a Clan Irongrip dwarf who no longer lives under the clan, and the town knows not to ask why. Mention Bitter Pass in his hearing and the conversation is over.
 
-## Services
+## Dealings
 
-| Service | Notes |
+| Matter | Notes |
 | :--- | :--- |
-| Tool repair & sharpening | Standard rate; he's good at this |
-| Basic fabrication | Nails, brackets, hinges |
-| Edge sharpening (weapons) | He can do it; he just won't say so confidently |
-| Weapon or armor fabrication | Not without supervision — he will refuse |
+| Expedition arms & armour | PHB prices; weapons in 2–4 days |
+| Repairs for enrolled students | At cost |
+| Smithing training | Forge Row only, unless he likes you |
+| Dwarf-hold news | He hears it; he doesn't always share it |
 
 ## Known Connections
 
-Apprentice (and indentured) to the missing Brakken Hammer-Fall. Slightly in awe of [[people/townsfolk/Brunhilde Hammerschlag]], the village's full smith, and tries not to show it.
+Runs the forge under the University's charter and lives on Forge Row among the Clan Irongrip and Clan Brock tradesfolk. Keeps a working peace with [[people/townsfolk/Brunhilde Hammerschlag]], who runs the village Smithy.

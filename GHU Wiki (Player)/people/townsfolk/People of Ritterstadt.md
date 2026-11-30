@@ -11,18 +11,19 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 - [[people/townsfolk/Ritter Konrad von Eisfeld]] — feudal lord, The Ritter's Hall
 - [[people/townsfolk/Vogt Ruprecht Ackermann]] — reeve, taxes, and records
 - [[people/townsfolk/Hauptmann Hildegard Stahlwulf]] — garrison commander, The Guardhouse
-- [[people/townsfolk/Ewald Wennerberg]] — garrison watch leader
+- [[people/townsfolk/Ewald Wennerberg]] — garrison watch leader (fell on the northern pass, Harvester 576)
 
 ## The University & the Consortium
 
+- [[people/faculty/Rektor Albrecht Weissmantel]] — Station Warden, the University's senior officer on site
 - [[people/townsfolk/Sigmund Holt]] — Field Research Officer, academic commissions
 - [[people/townsfolk/Drunik Runevault]] — Mining Consortium liaison, commercial commissions
 - [[people/faculty/Professor Wilhelmina Brandt]] — visiting faculty, antiquarian wardcraft
 
 ## Trades & Services
 
-- [[people/townsfolk/Brunhilde Hammerschlag]] — blacksmith, Hammerschlag Forge
-- [[people/townsfolk/Hogar Irongrip]] — apprentice smith (acting), The Iron Anvil
+- [[people/townsfolk/Brunhilde Hammerschlag]] — village blacksmith, Hammerschlag Forge
+- [[people/townsfolk/Hogar Irongrip]] — Master of the Forge, the University Forge on Forge Row
 - [[people/townsfolk/Lotte Kesselring]] — innkeeper, The Grey Wolf
 - [[people/townsfolk/Detlef Fellmann]] — furrier & pelt buyer, The Drying Shed
 - [[people/townsfolk/Hanz Korngut]] — miller, Die Mühle am Bach

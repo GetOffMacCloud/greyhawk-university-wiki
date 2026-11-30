@@ -37,7 +37,7 @@ The Blackfrost Bloom is currently active. You know this because the ground is co
 
 ## There Is No Law Here
 
-Perrenland's tax collectors stop at Traft, four days south. Beyond that, there is no canton court, no garrison to summon, and no official authority to appeal to. Ritterstadt's Ritter — Konrad von Eisfeld — has the right of a local lord in the old Oeridian tradition, but his jurisdiction ends at the palisade and is enforced by eleven farmsteads and a guardhouse with eight soldiers. Everything beyond that is settled by the people involved, or not settled at all.
+Perrenland's tax collectors stop at Traft, four days south. Beyond that, there is no canton court, no garrison to summon, and no official authority to appeal to. Ritterstadt's Ritter — Konrad von Eisfeld — has the right of a local lord in the old Oeridian tradition, but his jurisdiction ends at the palisade and the quay below it, and is enforced by a guardhouse garrison: a Hauptmann and seven soldiers at midsummer 576. Everything beyond that is settled by the people involved, or not settled at all.
 
 The University provides a framework for student conduct. The Ritter provides a framework for village governance. Neither has teeth in the wilderness. Plan accordingly.
 
@@ -55,7 +55,7 @@ They have not attacked Ritterstadt. This is a deliberate choice on their part. T
 
 Clan Irongrip holds Bitter Pass. Clan Brock holds the western approaches. Both clans have been in the Clatspurs for over four centuries. They trade in metal and information. They do not explain their politics to outsiders. They have opinions — well-formed, deeply-held opinions — about every significant event in the region going back further than any human institution's records.
 
-Hogar Irongrip, who operates the smithy in Ritterstadt, is a Clan Irongrip exile. The specific circumstances of his exile are not discussed. Do not ask about Bitter Pass politics in his presence unless you are prepared for a silence that will last until you change the subject.
+Hogar Irongrip, who runs the University Forge in Ritterstadt, is a Clan Irongrip exile. The specific circumstances of his exile are not discussed. Do not ask about Bitter Pass politics in his presence unless you are prepared for a silence that will last until you change the subject.
 
 ---
 

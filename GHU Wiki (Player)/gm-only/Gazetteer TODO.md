@@ -11,16 +11,16 @@ When a page goes live, link it from its region's `index.md`, which currently nam
 ## Ritterstadt
 
 - [ ] **The Fiend's Rest Public House**: create (vault: *The Fiend's Rest Public House*). The Job Board and the Heat Map hang here.
-- [ ] **The Grey Wolf**: review and publish
-- [ ] **The Ritter's Hall**: review and publish (it holds the Academic Registry annex)
-- [ ] **The Guardhouse**: review and publish. Check the garrison size first: *The World at a Glance* says eleven soldiers, *Common Knowledge* says eight.
-- [ ] **St. Erika's Chapel**: review and publish. Several DM-flagged terms to check.
-- [ ] **The Smithy**: review and publish
-- [ ] **The Mill**: review and publish
-- [ ] **The Farmsteads**: review and publish
-- [ ] **The Beckenhaus Farmstead**: review and publish. Field Report 004 is now public; make sure nothing on the page contradicts it.
-- [ ] **The McCockin Orchard**: review and publish. Field Report 003 puts the Waymark witness here.
-- [ ] **The Wachturm**: review and publish. Player-facing only; the binding network belongs in the vault.
+- [x] **The Grey Wolf**: review and publish
+- [x] **The Ritter's Hall**: review and publish (it holds the Academic Registry annex)
+- [x] **The Guardhouse**: review and publish. Check the garrison size first: *The World at a Glance* says eleven soldiers, *Common Knowledge* says eight.
+- [x] **St. Erika's Chapel**: review and publish. Several DM-flagged terms to check.
+- [x] **The Smithy**: review and publish
+- [x] **The Mill**: review and publish
+- [x] **The Farmsteads**: review and publish
+- [x] **The Beckenhaus Farmstead**: review and publish. Field Report 004 is now public; make sure nothing on the page contradicts it.
+- [x] **The McCockin Orchard**: review and publish. Field Report 003 puts the Waymark witness here.
+- [x] **The Wachturm**: review and publish. Player-facing only; the binding network belongs in the vault.
 - [ ] **The Vogt's Office**: create (named in 0003 · The Stolen Grain)
 
 ## Greyhawk University (the Field Station)

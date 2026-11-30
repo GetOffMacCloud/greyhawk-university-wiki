@@ -82,7 +82,7 @@ The current season (12th of Planting, 576 CY) is affected by the Blackfrost Bloo
 |   |   |   |   |
 |---|---|---|---|
 |Settlement|Population|Character|Distance from Ritterstadt|
-|Ritterstadt|~50 (growing)|University field station; expedition hub|—|
+|Ritterstadt|~200 (growing)|University field station; expedition hub|—|
 |Kottsmort|60–80|Trapper's outpost; closest intel on the northern bog|~25 miles E|
 |Horstham|200–400 (seasonal)|Iron mining town; tough, capable, unimpressed by outsiders|~3 days SW|
 |Traft|~400|Last market town before the Clatspurs; relatively civilized|~4 days S|
@@ -100,11 +100,11 @@ In 565 CY, four individuals, now known as the Four Founders, turned their backs 
 
 ### What Ritterstadt Is
 
-Ritterstadt is simultaneously a frontier outpost, an academic institution, and an ongoing experiment in whether civilization can be bootstrapped from scratch at the edge of the known world. Its population of approximately fifty souls includes former soldiers, displaced scholars, gnomish craftspeople, and several individuals whose reasons for being here are conspicuously vague. The University provides the organizational framework, the leveling system, the Job Board at the Fiend's Rest, the mission classification structure, but the settlement runs on collective resilience more than institutional authority.
+Ritterstadt is simultaneously a frontier outpost, an academic institution, and an ongoing experiment in whether civilization can be bootstrapped from scratch at the edge of the known world. Its population of some two hundred souls includes former soldiers, displaced scholars, gnomish craftspeople, the dwarves of Forge Row, the bargemen of the quay, and several individuals whose reasons for being here are conspicuously vague. The University provides the organizational framework, the leveling system, the Job Board at the Fiend's Rest, the mission classification structure, but the settlement runs on collective resilience more than institutional authority.
 
 ### What Ritterstadt Is Not
 
-Ritterstadt is not safe. The palisade is partially under repair. The census currently reads one out of a target fifty souls. The active threats listed on the Campaign Timepiece, the Blackfrost Bloom, the Wolf Nomad migration, are not background noise. They are real, proximate dangers that have already shaped the settlement's early history. New arrivals who treat Ritterstadt as a comfortable base from which to casually adventure will discover very quickly that the margin between "base" and "the thing you need rescuing from" is considerably thinner here than in more established settlements.
+Ritterstadt is not safe. The palisade is partially under repair. Only a dozen of the fifty seats on the town Moot's roll are filled. The active threats listed on the Campaign Timepiece, the Blackfrost Bloom, the Wolf Nomad migration, are not background noise. They are real, proximate dangers that have already shaped the settlement's early history. New arrivals who treat Ritterstadt as a comfortable base from which to casually adventure will discover very quickly that the margin between "base" and "the thing you need rescuing from" is considerably thinner here than in more established settlements.
 
 ---
 
@@ -147,7 +147,7 @@ Relationship to the University: Ambivalent tolerance. The University generates p
 
 ### Clan Irongrip and Clan Brock (Clatspur Dwarves)
 
-The two great dwarf clanholds of the western Teeth have maintained their positions for over four centuries. They are the most reliable long-term powers in the region and the most insular. They trade in metal and information. They do not explain their reasoning. The fact that Hogar Irongrip, a Clan Irongrip exile, currently operates out of Ritterstadt as the settlement's master smith is a diplomatic irregularity that both sides have elected not to address formally. For now.
+The two great dwarf clanholds of the western Teeth have maintained their positions for over four centuries. They are the most reliable long-term powers in the region and the most insular. They trade in metal and information. They do not explain their reasoning. The fact that Hogar Irongrip, a Clan Irongrip exile, currently runs the University Forge in Ritterstadt as its Master of the Forge is a diplomatic irregularity that both sides have elected not to address formally. For now.
 
 Relationship to the University: Commercially productive, politically sensitive. Never ask a Clatspur dwarf about Bitter Pass politics.
 
