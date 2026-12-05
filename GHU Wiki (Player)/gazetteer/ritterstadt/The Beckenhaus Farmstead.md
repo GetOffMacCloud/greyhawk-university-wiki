@@ -11,6 +11,8 @@ One of the eleven longhouses in Ritterstadt's farmstead cluster, on its eastern 
 
 ## The Family
 
+See also [[people/townsfolk/The Beckenhaus Family|The Beckenhaus Family]].
+
 | Name | Role | Age | Notes |
 | :--- | :--- | :---: | :--- |
 | **Gottfried Beckenhaus** | Father / Patriarch | ~60 | Quiet, methodical, slower than he used to be. Works the field daily without complaint. |

@@ -16,4 +16,6 @@ The household is four adults and two children: Kurt, his wife Marta-elder, his f
 
 ## Known Connections
 
+His household has its own page: [[people/townsfolk/The Beckenhaus Family|The Beckenhaus Family]].
+
 [[people/townsfolk/Vater Sigmund Wolfherz]] has treated little Marta and remains the family's trusted healer. The family trades grain through [[people/townsfolk/Hanz Korngut]]'s mill like every farmstead in the hamlet.

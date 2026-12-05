@@ -32,6 +32,7 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 
 - [[people/townsfolk/Vater Sigmund Wolfherz]] — priest & healer, St. Erika's Chapel
 - [[people/townsfolk/Kurt Beckenhaus]] — farmer, the Beckenhaus longhouse
+- [[people/townsfolk/The Beckenhaus Family]] — the whole household, three generations
 
 ## Klauberstadt
 
