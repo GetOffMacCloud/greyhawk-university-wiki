@@ -54,7 +54,7 @@
     "hast-util-to-jsx-runtime": "^2.3.7",
     "hast-util-to-string": "^3.0.1",
     "is-absolute-url": "^5.0.0",
-    "js-yaml": "^4.3.2",
+    "js-yaml": "^4.3.3",
     "lightningcss": "^1.33.0",
     "mdast-util-find-and-replace": "^3.0.5",
     "mdast-util-to-hast": "^13.2.2",
@@ -81,11 +81,11 @@
     "remark-math": "^6.0.0",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "remark-smartypants": "^3.0.3",
+    "remark-smartypants": "^3.1.0",
     "rfdc": "^1.4.1",
     "satori": "^0.19.3",
     "serve-handler": "^6.1.8",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "shiki": "^1.29.2",
     "source-map-support": "^0.5.21",
     "to-vfile": "^8.0.0",
@@ -94,8 +94,8 @@
     "unist-util-visit": "^5.2.0",
     "vfile": "^6.0.3",
     "workerpool": "^10.0.3",
-    "ws": "^8.23.0",
-    "yargs": "^18.2.0"
+    "ws": "^8.23.1",
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@types/d3": "^7.4.3",
@@ -107,7 +107,7 @@
     "@types/ws": "^8.18.2",
     "@types/yargs": "^17.0.35",
     "esbuild": "^0.28.2",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3"
   }
