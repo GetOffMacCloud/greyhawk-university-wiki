@@ -12,9 +12,14 @@ status: Enrolled
 party: Friday Night Field Trips
 sessions:
   - 2026-11-13
+  - 2026-11-27
+  - 2026-12-11
+  - 2026-12-18
 adventures:
   - SP-GA05
-credits_earned: 90
+  - SP-GA06
+  - SP-GA07
+credits_earned: 465
 credits_spent: 0
 enrolled_date: 0576-MM-DD
 tags:
@@ -263,7 +268,9 @@ tags:
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
 | | | *Enrollment* | — | — | — | — | 0 |
 | Patchwall 576 | SP-GA05 | SP-GA05 The Pilgrims of the Hollow Bell (Kalbach) | 75 | 15 | — | — | 90 |
-| | | **TOTAL** | **90** | | **0** | | **90** |
+| Ready'reat 576 | SP-GA06 | SP-GA06 Toll for Ritterstadt | 225 | — | — | — | 315 |
+| 576 | SP-GA07 | SP-GA07 The Fate of the Bell (partial credit) | 150 | — | — | — | 465 |
+| | | **TOTAL** | **465** | | **0** | | **465** |
 
 > [!tip] Credit Costs
 > - **Level 4 (Sophomore):** 1,000 cr total
@@ -277,6 +284,26 @@ tags:
 ---
 
 ## 📜 Expedition Log
+
+### SP-GA07 — The Fate of the Bell
+- **Date:** 2026-12-11 and 2026-12-18 (576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 150 (partial credit)
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
+
+### SP-GA06 — Toll for Ritterstadt
+- **Date:** 2026-11-27 (Ready'reat 3, 576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 225
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
 
 ### SP-GA05 — The Pilgrims of the Hollow Bell
 - **Date:** 2026-11-13 (Patchwall 576 CY)

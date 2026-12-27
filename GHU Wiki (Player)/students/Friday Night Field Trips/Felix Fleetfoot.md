@@ -12,10 +12,14 @@ status: Enrolled
 party: Friday Night Field Trips
 sessions:
   - 2026-11-06
+  - 2026-12-04
+  - 2026-12-18
 adventures:
   - "0001"
   - SP-GQ01
-credits_earned: 925
+  - SP-GA06
+  - SP-GA07
+credits_earned: 1300
 credits_spent: 0
 enrolled_date: 0576-MM-DD
 tags:
@@ -251,7 +255,9 @@ tags:
 | | | *Enrollment* | — | — | — | — | 0 |
 | Planting 576 | GHU-0001 | [[expeditions/job-board/0001 - The Rust-Red Extraction\|GHU-0001 The Rust-Red Extraction]] | 600 | — | — | — | 600 |
 | Brewfest 576 | SP-GQ01 | SP-GQ01 The Gaoler's Link | 300 | 25 | — | — | 925 |
-| | | **TOTAL** | **925** | | **0** | | **925** |
+| Ready'reat 576 | SP-GA06 | SP-GA06 Toll for Ritterstadt | 225 | — | — | — | 1150 |
+| 576 | SP-GA07 | SP-GA07 The Fate of the Bell (partial credit) | 150 | — | — | — | 1300 |
+| | | **TOTAL** | **1300** | | **0** | | **1300** |
 
 > [!tip] Credit Costs
 > - **Level 4 (Sophomore):** 1,000 cr total
@@ -265,6 +271,26 @@ tags:
 ---
 
 ## 📜 Expedition Log
+
+### SP-GA07 — The Fate of the Bell
+- **Date:** 2026-12-18 (576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 150 (partial credit)
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
+
+### SP-GA06 — Toll for Ritterstadt
+- **Date:** 2026-12-04 (Ready'reat 3, 576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 225
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
 
 ### SP-GQ01 — The Gaoler's Link
 - **Date:** 2026-11-06 (Brewfest 1–5, 576 CY)

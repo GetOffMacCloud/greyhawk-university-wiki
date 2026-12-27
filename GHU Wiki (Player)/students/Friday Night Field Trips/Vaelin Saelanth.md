@@ -12,9 +12,11 @@ status: Enrolled
 party: Friday Night Field Trips
 sessions:
   - 2026-11-13
+  - 2026-11-27
 adventures:
   - SP-GA05
-credits_earned: 75
+  - SP-GA06
+credits_earned: 300
 credits_spent: 0
 enrolled_date: 0576-MM-DD
 tags:
@@ -279,7 +281,8 @@ tags:
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
 | | | *Enrollment* | — | — | — | — | 0 |
 | Patchwall 576 | SP-GA05 | SP-GA05 The Pilgrims of the Hollow Bell (Kalbach) | 75 | — | — | — | 75 |
-| | | **TOTAL** | **75** | | **0** | | **75** |
+| Ready'reat 576 | SP-GA06 | SP-GA06 Toll for Ritterstadt | 225 | — | — | — | 300 |
+| | | **TOTAL** | **300** | | **0** | | **300** |
 
 > [!tip] Credit Costs
 > - **Level 4 (Sophomore):** 1,000 cr total
@@ -293,6 +296,16 @@ tags:
 ---
 
 ## 📜 Expedition Log
+
+### SP-GA06 — Toll for Ritterstadt
+- **Date:** 2026-11-27 (Ready'reat 3, 576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 225
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
 
 ### SP-GA05 — The Pilgrims of the Hollow Bell
 - **Date:** 2026-11-13 (Patchwall 576 CY)

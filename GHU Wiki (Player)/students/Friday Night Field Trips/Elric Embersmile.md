@@ -13,10 +13,12 @@ party: Friday Night Field Trips
 sessions:
   - 2026-11-06
   - 2026-11-13
+  - 2026-12-11
 adventures:
   - SP-GQ01
   - SP-GA05
-credits_earned: 455
+  - SP-GA07
+credits_earned: 605
 credits_spent: 0
 enrolled_date: 0576-MM-DD
 tags:
@@ -251,7 +253,8 @@ tags:
 | | | *Enrollment* | — | — | — | — | 0 |
 | Brewfest 576 | SP-GQ01 | SP-GQ01 The Gaoler's Link | 300 | 65 | — | — | 365 |
 | Patchwall 576 | SP-GA05 | SP-GA05 The Pilgrims of the Hollow Bell (Kalbach) | 75 | 15 | — | — | 455 |
-| | | **TOTAL** | **455** | | **0** | | **455** |
+| 576 | SP-GA07 | SP-GA07 The Fate of the Bell (partial credit) | 150 | — | — | — | 605 |
+| | | **TOTAL** | **605** | | **0** | | **605** |
 
 > [!tip] Credit Costs
 > - **Level 4 (Sophomore):** 1,000 cr total
@@ -265,6 +268,16 @@ tags:
 ---
 
 ## 📜 Expedition Log
+
+### SP-GA07 — The Fate of the Bell
+- **Date:** 2026-12-11 (576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 150 (partial credit)
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
 
 ### SP-GA05 — The Pilgrims of the Hollow Bell
 - **Date:** 2026-11-13 (Patchwall 576 CY)

@@ -12,9 +12,11 @@ status: Enrolled
 party: Friday Night Field Trips
 sessions:
   - 2026-11-06
+  - 2026-12-11
 adventures:
   - SP-GQ01
-credits_earned: 350
+  - SP-GA07
+credits_earned: 500
 credits_spent: 0
 enrolled_date: 0576-MM-DD
 tags:
@@ -261,7 +263,8 @@ tags:
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
 | | | *Enrollment* | — | — | — | — | 0 |
 | Brewfest 576 | SP-GQ01 | SP-GQ01 The Gaoler's Link | 300 | 50 | — | — | 350 |
-| | | **TOTAL** | **350** | | **0** | | **350** |
+| 576 | SP-GA07 | SP-GA07 The Fate of the Bell (partial credit) | 150 | — | — | — | 500 |
+| | | **TOTAL** | **500** | | **0** | | **500** |
 
 > [!tip] Credit Costs
 > - **Level 4 (Sophomore):** 1,000 cr total
@@ -275,6 +278,16 @@ tags:
 ---
 
 ## 📜 Expedition Log
+
+### SP-GA07 — The Fate of the Bell
+- **Date:** 2026-12-11 (576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 150 (partial credit)
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
 
 ### SP-GQ01 — The Gaoler's Link
 - **Date:** 2026-11-06 (Brewfest 1–5, 576 CY)

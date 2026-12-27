@@ -10,8 +10,15 @@ titles: []
 organization: None
 status: Enrolled
 party: Friday Night Field Trips
-adventures: []
-credits_earned: 0
+sessions:
+  - 2026-11-27
+  - 2026-12-04
+  - 2026-12-11
+  - 2026-12-18
+adventures:
+  - SP-GA06
+  - SP-GA07
+credits_earned: 375
 credits_spent: 0
 enrolled_date: 0576-MM-DD
 tags:
@@ -247,8 +254,9 @@ tags:
 | Date (CY) | Arc # | Quest Name | Credits Earned | Bonus | Credits Spent | Reason Spent | Balance |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: |
 | | | *Enrollment* | — | — | — | — | 0 |
-| | | | | | | | |
-| | | **TOTAL** | | | | | |
+| Ready'reat 576 | SP-GA06 | SP-GA06 Toll for Ritterstadt | 225 | — | — | — | 225 |
+| 576 | SP-GA07 | SP-GA07 The Fate of the Bell (partial credit) | 150 | — | — | — | 375 |
+| | | **TOTAL** | **375** | | **0** | | **375** |
 
 > [!tip] Credit Costs
 > - **Level 4 (Sophomore):** 1,000 cr total
@@ -263,13 +271,23 @@ tags:
 
 ## 📜 Expedition Log
 
-### Arc ____ — ____
-- **Date:** 
+### SP-GA07 — The Fate of the Bell
+- **Date:** 2026-12-11 and 2026-12-18 (576 CY)
 - **Role in Party:** 
 - **Key Moment:** 
-- **Credits Earned:** 
-- **Major Bonus Applied?** Y / N
-- **Field Report Submitted?** Y / N — *Bonus earned:* | *Counts toward Boon 2?* Y / N
+- **Credits Earned:** 150 (partial credit)
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
+- **Loadout Items Used:** 
+- **Items Lost / Penalties:** 
+
+### SP-GA06 — Toll for Ritterstadt
+- **Date:** 2026-11-27 and 2026-12-04 (Ready'reat 3, 576 CY)
+- **Role in Party:** 
+- **Key Moment:** 
+- **Credits Earned:** 225
+- **Major Bonus Applied?** N
+- **Field Report Submitted?** N
 - **Loadout Items Used:** 
 - **Items Lost / Penalties:** 
 
