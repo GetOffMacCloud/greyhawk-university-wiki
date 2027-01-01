@@ -6,6 +6,13 @@ The GM's side of [[start-here/joining-a-session|Joining a Session]]: the weekly 
 
 This folder is not built into the site, **but the repo is public on GitHub.** List tasks and page titles here, never what a page reveals or what the party will meet next. Plot notes belong in the Obsidian vault.
 
+## The monthly sign-up
+
+| When | Work |
+|:---|:---|
+| **The week before the new month** | Send every player the invitation, listing all of next month's sessions for both tables. |
+| **Once everyone has replied** | Make up a team of six for each session. Everyone plays at least once a month. Where possible, give every team a good mix of tanks and healers. |
+
 ## The weekly loop
 
 ### Friday Night Field Trips (every Friday)
@@ -51,7 +58,7 @@ For every page before `draft: true` comes off:
 ## Backlog
 
 ### Before the next session
-- [ ] Publish [[start-here/joining-a-session|Joining a Session]] once sign-ups and party size are filled in. Then add it to What's New and restore the link in What's New's intro ("For when things go up, see Joining a Session").
+- [x] Publish [[start-here/joining-a-session|Joining a Session]] (done 1 January 2027)
 - [x] Publish [[start-here/whats-new|What's New]], and link it from the home page and [[start-here/index|Start Here]] (done 1 January 2027)
 - [x] Rename the Ritterstadt Questers to InCider Rolls across the wiki (done 1 January 2027)
 - [ ] Commit and publish the 27 November report, *Toll for Ritterstadt: The First Toll*

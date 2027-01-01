@@ -1,13 +1,10 @@
 ---
 title: Joining a Session
-description: When the two tables play, and when new jobs, reports, credits and Free Press issues go up on the wiki.
-draft: true
+description: How to sign up, when the two tables play, and when new jobs, reports, credits and Free Press issues go up on the wiki.
 tags: [guide]
 ---
 
-*When we play, and when to check the wiki for what's new.*
-
-%% TODO before publishing: how players sign up for a session, and party size per table. %%
+*How to sign up, when we play, and when to check the wiki for what's new.*
 
 ## The two tables
 
@@ -15,7 +12,7 @@ Greyhawk University runs two tables. Both send students out from the Ritterstadt
 
 | Table | When it plays | Students |
 |:---|:---|:---|
-| **Friday Night Field Trips** | Every Friday night | A rotating roster that signs out from the Field Office for one commission at a time. See [[students/Friday Night Field Trips/index\|Friday Night Field Trips]]. |
+| **Friday Night Field Trips** | Every Friday night | A rotating roster that signs out from the Field Office for one commission at a time. See the [[students/index\|Student Ledger]]. |
 | **InCider Rolls** (formerly the Ritterstadt Questers) | The last two Tuesdays of each month | The Field Station's first party, who opened the Wachturm Arc. See the [[students/index\|Student Ledger]]. |
 
 ### The next Tuesday sessions
@@ -27,6 +24,19 @@ Greyhawk University runs two tables. Both send students out from the Ritterstadt
 | March 2027 | Tuesday 23 and Tuesday 30 |
 
 Cancellations and holiday breaks are announced on [[start-here/whats-new|What's New]].
+
+## Signing up
+
+Sign-ups happen once a month.
+
+1. **The invitation.** In the week before each new month, every player gets an invitation listing all of that month's sessions.
+2. **Your reply.** Reply with every session you're available for. The more you list, the easier the teams are to build.
+3. **The teams.** Once everyone has replied, the GM makes up a team of six for each session.
+
+When making up the teams, the GM:
+
+- **Makes sure everyone plays at least once a month.**
+- **Balances each party.** Where possible, every team gets a good mix of tanks and healers. If your character can fill either role, it's worth saying so in your reply.
 
 ## The release schedule
 
