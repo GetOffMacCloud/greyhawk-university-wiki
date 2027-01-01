@@ -65,7 +65,7 @@ For every page before `draft: true` comes off:
 - [x] Review and publish *The Fiend's Rest Public House* and *Vehlda Brett* (done 1 January 2027)
 
 ### This month
-- [ ] A portrait for Karet. The staged one (*Ritterstadt karet.jpg*) shows a bearded man; Karet is a woman
+- [x] A portrait for Karet (pen-and-ink engraving, done 1 January 2027)
 - [ ] The rest of the [[gm-only/Gazetteer TODO|Gazetteer TODO]]
 - [ ] Job Board posts 0009 to 0012: review, and publish each one on its job-post day
 - [ ] *Student Progress*

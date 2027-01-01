@@ -4,6 +4,8 @@ tags: [ritterstadt, npc, player-facing]
 
 # Karet
 
+![[Karet.png|300]]
+
 *Publican & Keeper of the Board · The Fiend's Rest Public House, Ritterstadt*
 
 Karet keeps [[gazetteer/ritterstadt/The Fiend's Rest Public House|the Fiend's Rest]]. She pours, cooks, lets the rooms, and runs the Job Board. She is observant, dry and unflappable, and she listens to every conversation in the room while seeming to hear none of them. Pack-merchants, travelers and every party that comes home off the road tell her their news first, which makes her the best-informed person in Ritterstadt and the least likely to say so.
