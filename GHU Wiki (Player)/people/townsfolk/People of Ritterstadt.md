@@ -11,7 +11,7 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 - [[people/townsfolk/Ritter Konrad von Eisfeld]] — feudal lord, The Ritter's Hall
 - [[people/townsfolk/Vogt Ruprecht Ackermann]] — reeve, taxes, and records
 - [[people/townsfolk/Hauptmann Hildegard Stahlwulf]] — garrison commander, The Guardhouse
-- [[people/townsfolk/Ewald Wennerberg]] — garrison watch leader (fell on the northern pass, Harvester 576)
+- [[people/townsfolk/Ewald Wennerberg]] — garrison watch leader (fell on the northern pass, Flocktime 576)
 
 ## The University & the Consortium
 
@@ -27,6 +27,7 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 - [[people/townsfolk/Lotte Kesselring]] — innkeeper, The Grey Wolf
 - [[people/townsfolk/Detlef Fellmann]] — furrier & pelt buyer, The Drying Shed
 - [[people/townsfolk/Hanz Korngut]] — miller, Die Mühle am Bach
+- [[people/townsfolk/Vehlda Brett]] — pack-merchant out of Verbobonc, a regular at The Fiend's Rest
 
 ## Faith & Folk
 

@@ -62,7 +62,7 @@ For every page before `draft: true` comes off:
 - [x] Publish [[start-here/whats-new|What's New]], and link it from the home page and [[start-here/index|Start Here]] (done 1 January 2027)
 - [x] Rename the Ritterstadt Questers to InCider Rolls across the wiki (done 1 January 2027)
 - [x] Commit and publish the 27 November report, *Toll for Ritterstadt: The First Toll* (done 1 January 2027)
-- [ ] Review and publish *The Fiend's Rest Public House* and *Vehlda Brett*
+- [x] Review and publish *The Fiend's Rest Public House* and *Vehlda Brett* (done 1 January 2027)
 
 ### This month
 - [ ] The rest of the [[gm-only/Gazetteer TODO|Gazetteer TODO]]

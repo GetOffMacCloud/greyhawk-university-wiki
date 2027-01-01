@@ -10,7 +10,7 @@ When a page goes live, link it from its region's `index.md`, which currently nam
 
 ## Ritterstadt
 
-- [ ] **The Fiend's Rest Public House**: create (vault: *The Fiend's Rest Public House*). The Job Board and the Heat Map hang here.
+- [x] **The Fiend's Rest Public House**: create (vault: *The Fiend's Rest Public House*). The Job Board and the Heat Map hang here.
 - [x] **The Grey Wolf**: review and publish
 - [x] **The Ritter's Hall**: review and publish (it holds the Academic Registry annex)
 - [x] **The Guardhouse**: review and publish. Check the garrison size first: *The World at a Glance* says eleven soldiers, *Common Knowledge* says eight.
