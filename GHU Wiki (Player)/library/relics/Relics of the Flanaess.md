@@ -16,7 +16,7 @@ draft: true
 | [[library/relics/The Mire-Glass Lens|The Mire-Glass Lens]]                 | <ul><li>Undiscovered</li></ul> | Wondrous Item (lens / focus)        | Rare             | Sealed under glass, H4 - The Glassed Hollow                                            |
 | The Verdigris Mask                   | <ul><li>Undiscovered</li></ul> | Wondrous Item (mask)                | Rare             | The reliquary, H7 - The Verdigris Tomb                                                 |
 | The Sunken Bell of Kessmark | <ul><li>Undiscovered</li></ul> | Wondrous Item (bell)                | Rare             | Hung in the wreck, B6 - The Drowned Bell                                               |
-| Brandt's Working Notes           | \-                             | Scholar's field notes (bound folio) | Mundane — unique | Ritterstadt Questers (requisitioned for the Capstone expedition; hers again on return) |
+| Brandt's Working Notes           | \-                             | Scholar's field notes (bound folio) | Mundane — unique | InCider Rolls (requisitioned for the Capstone expedition; hers again on return) |
 | [[library/relics/The Marrowstone|The Marrowstone]]                         | <ul><li>Undiscovered</li></ul> | Wondrous Item (anchor-stone core)   | Artifact         | Socket-end of the fallen pillar, I6 - The Marrowstone Reach                            |
 | [[library/relics/The Sevenfold Key|The Sevenfold Key]]                     | <ul><li>Undiscovered</li></ul> | Wondrous Item (tuning-rod)          | Artifact         | Vault centre, C1 - The Sevenfold Hush                                                  |
 

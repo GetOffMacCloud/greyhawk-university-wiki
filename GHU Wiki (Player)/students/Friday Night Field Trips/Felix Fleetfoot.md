@@ -303,7 +303,7 @@ tags:
 - **Items Lost / Penalties:** —
 
 ### Arc 0001 — [[expeditions/job-board/0001 - The Rust-Red Extraction|GHU-0001 The Rust-Red Extraction]]
-- **Date:** 2026-05-26 (10–15 Planting, 576 CY), with the Ritterstadt Questers
+- **Date:** 2026-05-26 (10–15 Planting, 576 CY), with InCider Rolls
 - **Role in Party:** Scout
 - **Key Moment:** Spotted the sharks first; opened a chest that turned out to be a mimic, then helped kill it with Sneak Attack
 - **Credits Earned:** 600

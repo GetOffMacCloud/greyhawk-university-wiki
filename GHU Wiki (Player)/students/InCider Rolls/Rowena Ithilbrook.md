@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "students/Ritterstadt Questers/Rowena Ithilbrook"
 name: Rowena Ithilbrook
 class: Cleric (Nature Domain)
 level: 4

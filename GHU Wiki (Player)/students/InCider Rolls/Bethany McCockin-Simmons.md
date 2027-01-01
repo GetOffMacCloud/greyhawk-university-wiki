@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "students/Ritterstadt Questers/Bethany McCockin-Simmons"
 name: Bethany McCockin-Simmons
 class: Paladin (Oath of Trithereon)
 level: 4

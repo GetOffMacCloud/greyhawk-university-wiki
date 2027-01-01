@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "students/Ritterstadt Questers/Tuldrim Hammerfall"
 name: Tuldrim Hammerfall
 class: Fighter (Furyondian Crusader)
 level: 4

@@ -1,11 +1,11 @@
 ---
-description: First field publication of the Ritterstadt Questers (Freshman Cohort 576 CY). A sober academic account of an aerial selachian swarm sighting on the Ritterstadt–Ochre Escarpment road, with proposed taxonomic designation.
+description: First field publication of InCider Rolls (Freshman Cohort 576 CY). A sober academic account of an aerial selachian swarm sighting on the Ritterstadt–Ochre Escarpment road, with proposed taxonomic designation.
 tags:
   - university
   - student-paper
   - cryptozoology
   - sepia-uplands
-  - ritterstadt-questers
+  - incider-rolls
   - publication
 paper_id: "RQ-0001"
 authors: [Bethany McCockin-Simmons, Bromm StoneWarden, Felix Fleetfoot, Rowena Ithilbrook, Tuldrim Hammerfall, Flora Gibson]
@@ -208,4 +208,4 @@ The following statements were composed independently within four (4) hours of th
 
 ---
 
-*Filed at the Ritterstadt Satellite Station, Greyhawk University. Original on vellum; copies in the Station archive and the Fiend's Rest job board (excerpt only). For the record of the Ritterstadt Questers, see Ritterstadt Questers. For related Sepia Uplands anomaly literature, see E3 - The Flan Waymark and Regional Guide - The Sepia Uplands & Lake Quag.*
+*Filed at the Ritterstadt Satellite Station, Greyhawk University. Original on vellum; copies in the Station archive and the Fiend's Rest job board (excerpt only). For the record of InCider Rolls, see the [[students/index#InCider Rolls|Student Ledger]]. For related Sepia Uplands anomaly literature, see E3 - The Flan Waymark and Regional Guide - The Sepia Uplands & Lake Quag.*

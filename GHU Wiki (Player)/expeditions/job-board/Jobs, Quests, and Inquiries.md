@@ -16,9 +16,9 @@ tags: [university, ritterstadt, quests]
 
 | Contract | Taken by | Report |
 | --- | --- | --- |
-| [[expeditions/job-board/0001 - The Rust-Red Extraction\|0001 · The Rust-Red Extraction]] | Ritterstadt Questers | [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction\|Field Report 001]] |
-| [[expeditions/job-board/0002 - Cold Trails\|0002 · Cold Trails]] | Ritterstadt Questers | [[expeditions/session-reports/Field Report 002 - Cold Trails\|Field Report 002]] |
-| [[expeditions/job-board/0004 - The Man from the South\|0004 · The Man from the South]] | Ritterstadt Questers | [[expeditions/session-reports/Field Report 004 - The Man from the South\|Field Report 004]] |
+| [[expeditions/job-board/0001 - The Rust-Red Extraction\|0001 · The Rust-Red Extraction]] | InCider Rolls | [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction\|Field Report 001]] |
+| [[expeditions/job-board/0002 - Cold Trails\|0002 · Cold Trails]] | InCider Rolls | [[expeditions/session-reports/Field Report 002 - Cold Trails\|Field Report 002]] |
+| [[expeditions/job-board/0004 - The Man from the South\|0004 · The Man from the South]] | InCider Rolls | [[expeditions/session-reports/Field Report 004 - The Man from the South\|Field Report 004]] |
 
 Capstone Quests are never posted here; a Department Head assigns them under seal. See [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]].
 

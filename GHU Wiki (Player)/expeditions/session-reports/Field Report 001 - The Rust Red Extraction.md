@@ -1,6 +1,6 @@
 ---
 title: Field Report 001 — The Rust-Red Extraction
-description: The Ritterstadt Questers' first field thesis — survey of the Ochre Escarpment, the Waymark interior, recovery of the Yrith Kael vessel, and the full ledger of assets lent, found, and turned in.
+description: InCider Rolls' first field thesis — survey of the Ochre Escarpment, the Waymark interior, recovery of the Yrith Kael vessel, and the full ledger of assets lent, found, and turned in.
 tags:
   - field-report
   - ritterstadt

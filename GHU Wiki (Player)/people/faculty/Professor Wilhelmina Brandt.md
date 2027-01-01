@@ -22,4 +22,4 @@ Tall, straight-backed, past sixty and utterly unbothered by it. Iron-grey hair p
 
 ## Known Connections
 
-Professional rival and reluctant ally of [[people/townsfolk/Sigmund Holt]], who has been working from her published lexicon for months. Works around [[people/townsfolk/Ritter Konrad von Eisfeld]]'s custody rules with visible impatience. Has decided the Ritterstadt Questers are competent — high praise, from her.
+Professional rival and reluctant ally of [[people/townsfolk/Sigmund Holt]], who has been working from her published lexicon for months. Works around [[people/townsfolk/Ritter Konrad von Eisfeld]]'s custody rules with visible impatience. Has decided InCider Rolls are competent — high praise, from her.

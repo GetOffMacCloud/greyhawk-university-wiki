@@ -1,0 +1,39 @@
+---
+title: What's New
+description: Every release to the wiki, newest first.
+draft: true
+tags: [guide]
+---
+
+*Every release to the wiki, newest first. For when things go up, see [[start-here/joining-a-session|Joining a Session]].*
+
+## January 2027
+
+### 1 January
+- The Ritterstadt Questers are now **InCider Rolls**. They play on the last two Tuesdays of each month.
+- New: [[start-here/joining-a-session|Joining a Session]], with both tables' schedules and when reports, jobs and Free Press issues go up.
+- New: this page.
+
+## December 2026
+
+### 5 December
+- New: [[people/townsfolk/The Beckenhaus Family|The Beckenhaus Family]].
+
+## November 2026
+
+### 30 November
+- Ten Ritterstadt places published: [[gazetteer/ritterstadt/The Grey Wolf|the Grey Wolf]], [[gazetteer/ritterstadt/The Ritter's Hall|the Ritter's Hall]], [[gazetteer/ritterstadt/The Guardhouse|the Guardhouse]], [[gazetteer/ritterstadt/St. Erika's Chapel|St. Erika's Chapel]], [[gazetteer/ritterstadt/The Smithy|the Smithy]], [[gazetteer/ritterstadt/The Mill|the Mill]], [[gazetteer/ritterstadt/The Farmsteads|the Farmsteads]], [[gazetteer/ritterstadt/The Beckenhaus Farmstead|the Beckenhaus Farmstead]], [[gazetteer/ritterstadt/The McCockin Orchard|the McCockin Orchard]] and [[gazetteer/ritterstadt/The Wachturm|the Wachturm]].
+- New: [[people/faculty/Rektor Albrecht Weissmantel|Rektor Albrecht Weissmantel]].
+
+### 29 November
+- Thirteen new paladin oaths, one for each of the Greyhawk gods, and a revised Oath of Trithereon. See [[start-here/character-creation|Character Creation]].
+- Four new playable peoples: [[library/peoples/Aasimar/Aasimar|Aasimar]], [[library/peoples/Aarakocra/Aarakocra|Aarakocra]], [[library/peoples/Kobolds/Kobolds|Kobolds]] and [[library/peoples/Fairies/Fairies|Fairies]].
+- The eight [[factions/index|department pages]], [[start-here/Declared Majors|Majors & Minors]], [[gazetteer/greyhawk-university/Extracurricular Organizations|Student Organizations]] and [[start-here/Research Grants|Research Grants]] published.
+- The [[students/index|Student Ledger]] rebuilt with both tables.
+- The four Goliath clans added to [[library/peoples/Goliath/Goliaths|Goliaths]].
+
+### 27–28 November
+- Student pages published for the Friday Night Field Trips roster, with portraits, and checked against D&D Beyond.
+- November session reports posted, and the Gaoler's Link and Hollow Bell Credits paid. See [[expeditions/session-reports/index|Session Reports]].
+- Three issues of [[herald/index|the Ritterstadt Free Press]]: 16 Patchwall, 23 Patchwall and 3 Ready'reat 576.
+- The wiki gets the University crest and its navy, steel, blue and gold colours.

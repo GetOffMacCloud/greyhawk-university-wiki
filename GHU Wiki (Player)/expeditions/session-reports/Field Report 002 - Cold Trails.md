@@ -1,6 +1,6 @@
 ---
 title: Field Report 002 — Cold Trails
-description: The Ritterstadt Questers' winter contract on the northern pass, the displaced wolf pack destroyed at the den mouth, the chamber the wolves would not enter, Dietrich Hammerschlag's effects brought home, and one death on the return road.
+description: InCider Rolls' winter contract on the northern pass, the displaced wolf pack destroyed at the den mouth, the chamber the wolves would not enter, Dietrich Hammerschlag's effects brought home, and one death on the return road.
 tags:
   - field-report
   - ritterstadt

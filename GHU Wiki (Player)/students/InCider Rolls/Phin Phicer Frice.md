@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "students/Ritterstadt Questers/Phin Phicer Frice"
 name: Phin Phicer Frice
 class: Bard (College of Lore)
 level: 3

@@ -1,11 +1,11 @@
 ---
-description: Second field publication of the Ritterstadt Questers (Freshman Cohort 576 CY). A field encounter with a juvenile xorn at the Flan Waymark interior (Hex E3), with morphological notes on a subadult specimen and post-fact observations on a Material Plane xorn family unit.
+description: Second field publication of InCider Rolls (Freshman Cohort 576 CY). A field encounter with a juvenile xorn at the Flan Waymark interior (Hex E3), with morphological notes on a subadult specimen and post-fact observations on a Material Plane xorn family unit.
 tags:
   - university
   - student-paper
   - cryptozoology
   - sepia-uplands
-  - ritterstadt-questers
+  - incider-rolls
   - publication
   - xorn
   - elemental-fauna
@@ -77,7 +77,7 @@ The post-mortem examination of the adult specimen in the adjoining sanctum chamb
 
 ### 2.3 Witness Composition
 
-All six members of the Ritterstadt Questers were present for the juvenile engagement. All six were present for the post-fact discovery of the adult and the nest. Affidavit content is in Appendix A.
+All six members of InCider Rolls were present for the juvenile engagement. All six were present for the post-fact discovery of the adult and the nest. Affidavit content is in Appendix A.
 
 ---
 

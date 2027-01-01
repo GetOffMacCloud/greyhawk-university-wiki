@@ -22,4 +22,4 @@ Broad and unhurried, with stone-grey in his beard and the permanent squint of a 
 
 ## Known Connections
 
-Commercial counterpart to [[people/townsfolk/Sigmund Holt]] — they cooperate, and openly disagree about what matters. His commissions have made him the Ritterstadt Questers' most regular employer.
+Commercial counterpart to [[people/townsfolk/Sigmund Holt]] — they cooperate, and openly disagree about what matters. His commissions have made him InCider Rolls' most regular employer.

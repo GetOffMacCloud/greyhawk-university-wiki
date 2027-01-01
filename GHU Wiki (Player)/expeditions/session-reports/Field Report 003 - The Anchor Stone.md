@@ -1,6 +1,6 @@
 ---
 title: Field Report 003 — The Anchor Stone
-description: The Ritterstadt Questers' return to the Flan Waymark as repairers rather than prospectors — the first stabilised node in the record, the two guardian constructs destroyed in the doing, the bearing the anchor stone would not stop pointing along, and the witness who came home with them.
+description: InCider Rolls' return to the Flan Waymark as repairers rather than prospectors — the first stabilised node in the record, the two guardian constructs destroyed in the doing, the bearing the anchor stone would not stop pointing along, and the witness who came home with them.
 tags:
   - field-report
   - ritterstadt

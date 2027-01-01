@@ -1,7 +1,47 @@
 ---
 title: Joining a Session
+description: When the two tables play, and when new jobs, reports, credits and Free Press issues go up on the wiki.
 draft: true
 tags: [guide]
 ---
 
-*Placeholder. Add how players sign up, the session schedule, party size and how expeditions are posted.*
+*When we play, and when to check the wiki for what's new.*
+
+%% TODO before publishing: how players sign up for a session, and party size per table. %%
+
+## The two tables
+
+Greyhawk University runs two tables. Both send students out from the Ritterstadt Field Station, and both tables' students share one world: what one table finds, the other can build on.
+
+| Table | When it plays | Students |
+|:---|:---|:---|
+| **Friday Night Field Trips** | Every Friday night | A rotating roster that signs out from the Field Office for one commission at a time. See [[students/Friday Night Field Trips/index\|Friday Night Field Trips]]. |
+| **InCider Rolls** (formerly the Ritterstadt Questers) | The last two Tuesdays of each month | The Field Station's first party, who opened the Wachturm Arc. See the [[students/index\|Student Ledger]]. |
+
+### The next Tuesday sessions
+
+| Month | Sessions |
+|:---|:---|
+| January 2027 | Tuesday 19 and Tuesday 26 |
+| February 2027 | Tuesday 16 and Tuesday 23 |
+| March 2027 | Tuesday 23 and Tuesday 30 |
+
+Cancellations and holiday breaks are announced on [[start-here/whats-new|What's New]].
+
+## The release schedule
+
+This is what goes up on the wiki, and when.
+
+| What | Friday Night Field Trips | InCider Rolls |
+|:---|:---|:---|
+| New [[expeditions/job-board/Jobs, Quests, and Inquiries\|Job Board]] postings | The Tuesday before the session | The Saturday before the session |
+| [[expeditions/session-reports/index\|Session report]] and Credits paid | By the Sunday after | By the Thursday after |
+| Student pages (level-ups, new gear, deeds) | With the session report | With the session report |
+| [[herald/index\|The Ritterstadt Free Press]] | One issue in each week we play | One issue in each week we play |
+| New places, people and Library pages | When the students first reach the place, meet the person or hear about the thing | Same |
+
+Every release is listed, newest first, on [[start-here/whats-new|What's New]].
+
+## If something is missing
+
+If a report, a Credit payment or a page update hasn't gone up by the day above, ask at the table or in the group chat. Catching errors on student pages is especially welcome: they're built from D&D Beyond and checked by hand.

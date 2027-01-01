@@ -1,5 +1,5 @@
 ---
-description: "Field Thesis #0001 — The Rust-Red Extraction. A University-sanctioned expedition into the Sepia Uplands run by the Ritterstadt Questers."
+description: "Field Thesis #0001 — The Rust-Red Extraction. A University-sanctioned expedition into the Sepia Uplands run by InCider Rolls."
 adventure_num: "0001"
 mission_type: 📜 Field Thesis
 status: ✅ Complete
@@ -41,7 +41,7 @@ session_nums: []
 ---
 
 ## 🛡️ The Research Party
-Run by the Ritterstadt Questers, six Freshmen at Level 3: [[students/Ritterstadt Questers/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], Bromm StoneWarden, [[students/Friday Night Field Trips/Felix Fleetfoot|Felix Fleetfoot]], Flora Gibson, [[students/Ritterstadt Questers/Rowena Ithilbrook|Rowena Ithilbrook]] and [[students/Ritterstadt Questers/Tuldrim Hammerfall|Tuldrim Hammerfall]]. Five days in the field; 600 Credits to each student.
+Run by InCider Rolls, six Freshmen at Level 3: [[students/InCider Rolls/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], Bromm StoneWarden, [[students/Friday Night Field Trips/Felix Fleetfoot|Felix Fleetfoot]], Flora Gibson, [[students/InCider Rolls/Rowena Ithilbrook|Rowena Ithilbrook]] and [[students/InCider Rolls/Tuldrim Hammerfall|Tuldrim Hammerfall]]. Five days in the field; 600 Credits to each student.
 
 The assets lent, found and turned in are listed in the field report's ledger.
 
@@ -49,4 +49,4 @@ The assets lent, found and turned in are listed in the field report's ledger.
 
 ## 🧭 The Expedition Record
 
-The Ritterstadt Questers ran this expedition. Their full account of the outward journey, the Waymark interior and the recovery is filed as [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction|Field Report 001 — The Rust-Red Extraction]].
+InCider Rolls ran this expedition. Their full account of the outward journey, the Waymark interior and the recovery is filed as [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction|Field Report 001 — The Rust-Red Extraction]].

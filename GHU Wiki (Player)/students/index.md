@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "students/Ritterstadt Questers/index"
 title: The Student Ledger
 ---
 
@@ -6,19 +8,19 @@ title: The Student Ledger
 
 Students enrol as Freshmen at 3rd level and declare a Major at 4th; see [[start-here/Declared Majors|Majors & Minors]] and [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]]. Click a name for the full record: sheet, Credits, deeds and standing.
 
-## Ritterstadt Questers
+## InCider Rolls
 
-The Field Station's first party, who opened the Wachturm Arc: the Rust-Red Extraction, Cold Trails, the Anchor Stone Capstone and the Man from the South. Their records are in the [[expeditions/session-reports/index|field reports]]. **7 students.**
+The Field Station's first party (formerly the Ritterstadt Questers), who play on the last two Tuesdays of each month. They opened the Wachturm Arc: the Rust-Red Extraction, Cold Trails, the Anchor Stone Capstone and the Man from the South. Their records are in the [[expeditions/session-reports/index|field reports]]. **7 students.**
 
 | Student | People | Class | Level · Year | Major | Club |
 |:---|:---|:---|:---|:---|:---|
-| [[students/Ritterstadt Questers/Bethany McCockin-Simmons\|Bethany McCockin-Simmons]] | Oeridian | Paladin (Oath of Trithereon) | 4 · Sophomore | Military Theory | The Fencing Club |
-| [[students/Ritterstadt Questers/Celenin of the Phostwood\|Celenin of the Phostwood]] | Half-Elf | Fighter (Cavalier) | 4 · Sophomore | Political Philosophy & Diplomacy | — |
-| [[students/Ritterstadt Questers/Fennel Bramblewick\|Fennel Bramblewick]] | Deep Gnome (Svirfneblin) | Wizard (School of Divination) | 4 · Sophomore | *Undeclared* | — |
-| [[students/Ritterstadt Questers/Ivan Lennon\|Ivan Lennon]] | Half-Elf (Hospii Nomad) | Warlock (The Fiend · Pact of the Chain) | 3 · Freshman | *Undeclared* | — |
-| [[students/Ritterstadt Questers/Phin Phicer Frice\|Phin Phicer Frice]] | Rhennee | Bard (College of Lore) | 3 · Freshman | *Undeclared* | — |
-| [[students/Ritterstadt Questers/Rowena Ithilbrook\|Rowena Ithilbrook]] | Valley Elf | Cleric (Nature Domain) | 4 · Sophomore | Natural Philosophy | The Medics' Circle |
-| [[students/Ritterstadt Questers/Tuldrim Hammerfall\|Tuldrim Hammerfall]] | Mountain Dwarf | Fighter (Furyondian Crusader) | 4 · Sophomore | *Undeclared* | — |
+| [[students/InCider Rolls/Bethany McCockin-Simmons\|Bethany McCockin-Simmons]] | Oeridian | Paladin (Oath of Trithereon) | 4 · Sophomore | Military Theory | The Fencing Club |
+| [[students/InCider Rolls/Celenin of the Phostwood\|Celenin of the Phostwood]] | Half-Elf | Fighter (Cavalier) | 4 · Sophomore | Political Philosophy & Diplomacy | — |
+| [[students/InCider Rolls/Fennel Bramblewick\|Fennel Bramblewick]] | Deep Gnome (Svirfneblin) | Wizard (School of Divination) | 4 · Sophomore | *Undeclared* | — |
+| [[students/InCider Rolls/Ivan Lennon\|Ivan Lennon]] | Half-Elf (Hospii Nomad) | Warlock (The Fiend · Pact of the Chain) | 3 · Freshman | *Undeclared* | — |
+| [[students/InCider Rolls/Phin Phicer Frice\|Phin Phicer Frice]] | Rhennee | Bard (College of Lore) | 3 · Freshman | *Undeclared* | — |
+| [[students/InCider Rolls/Rowena Ithilbrook\|Rowena Ithilbrook]] | Valley Elf | Cleric (Nature Domain) | 4 · Sophomore | Natural Philosophy | The Medics' Circle |
+| [[students/InCider Rolls/Tuldrim Hammerfall\|Tuldrim Hammerfall]] | Mountain Dwarf | Fighter (Furyondian Crusader) | 4 · Sophomore | *Undeclared* | — |
 
 ## Friday Night Field Trips
 
