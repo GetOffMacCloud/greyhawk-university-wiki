@@ -8,6 +8,7 @@ title: Greyhawk University
 > - [[expeditions/job-board/index|The Job Board]]
 > - [[maps/index|Maps]]
 > - [[library/index|The Library]]
+> - [[start-here/whats-new|What's New]]
 
 <div class="home-grid">
 

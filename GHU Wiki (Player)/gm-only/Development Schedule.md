@@ -51,8 +51,8 @@ For every page before `draft: true` comes off:
 ## Backlog
 
 ### Before the next session
-- [ ] Publish [[start-here/joining-a-session|Joining a Session]] once sign-ups and party size are filled in
-- [ ] Publish [[start-here/whats-new|What's New]], and link it from the home page and [[start-here/index|Start Here]]
+- [ ] Publish [[start-here/joining-a-session|Joining a Session]] once sign-ups and party size are filled in. Then add it to What's New and restore the link in What's New's intro ("For when things go up, see Joining a Session").
+- [x] Publish [[start-here/whats-new|What's New]], and link it from the home page and [[start-here/index|Start Here]] (done 1 January 2027)
 - [x] Rename the Ritterstadt Questers to InCider Rolls across the wiki (done 1 January 2027)
 - [ ] Commit and publish the 27 November report, *Toll for Ritterstadt: The First Toll*
 - [ ] Review and publish *The Fiend's Rest Public House* and *Vehlda Brett*

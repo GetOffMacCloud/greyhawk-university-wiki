@@ -1,18 +1,16 @@
 ---
 title: What's New
 description: Every release to the wiki, newest first.
-draft: true
 tags: [guide]
 ---
 
-*Every release to the wiki, newest first. For when things go up, see [[start-here/joining-a-session|Joining a Session]].*
+*Every release to the wiki, newest first.*
 
 ## January 2027
 
 ### 1 January
 - The Ritterstadt Questers are now **InCider Rolls**. They play on the last two Tuesdays of each month.
-- New: [[start-here/joining-a-session|Joining a Session]], with both tables' schedules and when reports, jobs and Free Press issues go up.
-- New: this page.
+- New: this page, linked from the home page and [[start-here/index|Start Here]].
 
 ## December 2026
 

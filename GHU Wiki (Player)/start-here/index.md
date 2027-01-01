@@ -13,3 +13,4 @@ This is an open-world, West Marches style campaign: there is no fixed party. Pla
 - [[start-here/house-rules|House Rules]] and the shared [[start-here/rules/Campaign House Rules|Campaign House Rules]]
 - [[start-here/The Tuition & Leveling Table|The Tuition & Leveling Table]]: Credits, Capstones and levelling up
 - [[start-here/using-this-wiki|Using This Wiki]]
+- [[start-here/whats-new|What's New]]: every release to the wiki, newest first
