@@ -4,6 +4,8 @@ tags: [ritterstadt, npc, player-facing]
 
 # Vehlda Brett
 
+![[Vehlda_Brett.png|300]]
+
 *Human · Pack-Merchant · Out of Verbobonc; quarters at the Fiend's Rest, Ritterstadt*
 
 Mistress Vehlda Brett runs a mule train up the Sepia route from Verbobonc, by way of Traft and the south road, between the spring thaw and the first hard snow. When her train is in, she takes a room at [[gazetteer/ritterstadt/The Fiend's Rest Public House|the Fiend's Rest]] and the common room turns into a market. Half of what Ritterstadt can't make for itself (lamp oil, needles, good cloth, paper and ink) came up the road on one of her mules.
