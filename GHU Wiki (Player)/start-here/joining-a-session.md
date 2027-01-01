@@ -29,8 +29,8 @@ Cancellations and holiday breaks are announced on [[start-here/whats-new|What's 
 
 Sign-ups happen once a month.
 
-1. **The invitation.** In the week before each new month, every player gets an invitation listing all of that month's sessions.
-2. **Your reply.** Reply with every session you're available for. The more you list, the easier the teams are to build.
+1. **The invitation.** In the week before each new month, every player gets an invitation on Discord listing all of that month's sessions.
+2. **Your reply.** Reply on Discord with every session you're available for. The more you list, the easier the teams are to build.
 3. **The teams.** Once everyone has replied, the GM makes up a team of six for each session.
 
 When making up the teams, the GM:
@@ -54,4 +54,4 @@ Every release is listed, newest first, on [[start-here/whats-new|What's New]].
 
 ## If something is missing
 
-If a report, a Credit payment or a page update hasn't gone up by the day above, ask at the table or in the group chat. Catching errors on student pages is especially welcome: they're built from D&D Beyond and checked by hand.
+If a report, a Credit payment or a page update hasn't gone up by the day above, ask at the table or on Discord. Catching errors on student pages is especially welcome: they're built from D&D Beyond and checked by hand.

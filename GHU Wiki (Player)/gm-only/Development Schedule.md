@@ -10,7 +10,7 @@ This folder is not built into the site, **but the repo is public on GitHub.** Li
 
 | When | Work |
 |:---|:---|
-| **The week before the new month** | Send every player the invitation, listing all of next month's sessions for both tables. |
+| **The week before the new month** | Send every player the invitation on Discord, listing all of next month's sessions for both tables. |
 | **Once everyone has replied** | Make up a team of six for each session. Everyone plays at least once a month. Where possible, give every team a good mix of tanks and healers. |
 
 ## The weekly loop
