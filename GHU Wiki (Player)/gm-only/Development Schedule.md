@@ -66,6 +66,8 @@ For every page before `draft: true` comes off:
 
 ### This month
 - [x] A portrait for Karet (pen-and-ink engraving, done 1 January 2027)
+- [x] Redraw the older Ritterstadt and faculty portraits as engravings (14 redone, Weissmantel's kept; done 1 January 2027)
+- [x] A portrait for Vehlda Brett (done 1 January 2027)
 - [ ] The rest of the [[gm-only/Gazetteer TODO|Gazetteer TODO]]
 - [ ] Job Board posts 0009 to 0012: review, and publish each one on its job-post day
 - [ ] *Student Progress*
