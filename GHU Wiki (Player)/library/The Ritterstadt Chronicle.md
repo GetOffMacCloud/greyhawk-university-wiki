@@ -7,8 +7,8 @@ tags: [university, ritterstadt, timeline]
 
 | Oerth date | Expedition | Party | Region | Outcome | Record |
 |---|---|---|---|---|---|
-| Planting 15, 576 | [[expeditions/job-board/0001 - The Rust-Red Extraction\|0001 · The Rust-Red Extraction]] | InCider Rolls | E3: the Ochre Escarpment and the Flan Waymark | ✅ Complete | [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction\|Field Report 001]] |
-| Harvester 12, 576 | [[expeditions/job-board/0002 - Cold Trails\|0002 · Cold Trails]] | InCider Rolls | The northern pass | ✅ Complete | [[expeditions/session-reports/Field Report 002 - Cold Trails\|Field Report 002]] |
+| Planting 10–14, 576 | [[expeditions/job-board/0001 - The Rust-Red Extraction\|0001 · The Rust-Red Extraction]] | InCider Rolls | E3: the Ochre Escarpment and the Flan Waymark | ✅ Complete | [[expeditions/session-reports/Field Report 001 - The Rust Red Extraction\|Field Report 001]] |
+| Flocktime 576 | [[expeditions/job-board/0002 - Cold Trails\|0002 · Cold Trails]] | InCider Rolls | The northern pass | ✅ Complete | [[expeditions/session-reports/Field Report 002 - Cold Trails\|Field Report 002]] |
 | Harvester 576 | 0003 · The Anchor Stone *(Capstone)* | InCider Rolls | E3: the Flan Waymark | ✅ Capstone passed | [[expeditions/session-reports/Field Report 003 - The Anchor Stone\|Field Report 003]] |
 | Harvester 22–24, 576 | [[expeditions/job-board/0004 - The Man from the South\|0004 · The Man from the South]] | InCider Rolls | Ritterstadt | 🟠 Partial | [[expeditions/session-reports/Field Report 004 - The Man from the South\|Field Report 004]] |
 | Brewfest 1–5, 576 | SP-GQ01 · The Gaoler's Link | Friday Night Field Trips | The Field Station Archive and the Landing | ✅ Complete | [[expeditions/session-reports/2026-11-06 - The Gaoler's Link\|Session report]] |
