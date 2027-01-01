@@ -8,7 +8,7 @@ tags: [ritterstadt, npc, player-facing]
 
 *Human · Garrison Soldier · The Guardhouse, Ritterstadt*
 
-> [!warning] Died 12 Harvester, 576 CY
+> [!warning] Died Flocktime 576 CY
 > Killed by a gorgon on the descent from the northern pass, travelling under InCider Rolls' escort. He was the first to fall in that fight. The party carried the news, and what remained of him, back to the garrison.
 
 Ewald was the garrison's second watch leader — a competent, reliable soldier who pulled difficult rotations without complaint and handled equipment maintenance with real care. He volunteered for the northern watches more often than most.

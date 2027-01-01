@@ -8,7 +8,7 @@ target_region:
   - Sepia Uplands
   - Northern Pass
 lead_liaison: "Ritter Konrad von Eisfeld"
-date_posted: 0576-Harvester-12
+date_posted: 0576-Flocktime
 danger_level: 1
 university_credits: 320
 tags:
@@ -21,7 +21,7 @@ session_nums: []
 ---
 
 # 📌 Contract #0002 — Cold Trails
-**Posted by:** [[people/townsfolk/Ritter Konrad von Eisfeld]] | **Date:** 12 Harvester 576 C.Y.
+**Posted by:** [[people/townsfolk/Ritter Konrad von Eisfeld]] | **Date:** Flocktime 576 C.Y.
 **Danger Rating:** 1 / 5 | **Mission Type:** ⚔️ Frontier Vigil
 
 ---
@@ -55,4 +55,4 @@ session_nums: []
 ---
 
 > [!tldr] Notes from Past Expeditions
-> *Taken by InCider Rolls in Harvester 576: [[students/InCider Rolls/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], [[students/InCider Rolls/Celenin of the Phostwood|Celenin of the Phostwood]], [[students/InCider Rolls/Fennel Bramblewick|Fennel Bramblewick]], [[students/InCider Rolls/Phin Phicer Frice|Phin Phicer Frice]] and [[students/InCider Rolls/Rowena Ithilbrook|Rowena Ithilbrook]]. The displaced wolf pack was destroyed at the den mouth, and Dietrich Hammerschlag's effects came home. Read their account in [[expeditions/session-reports/Field Report 002 - Cold Trails|Field Report 002 — Cold Trails]].*
+> *Taken by InCider Rolls in Flocktime 576: [[students/InCider Rolls/Bethany McCockin-Simmons|Bethany McCockin-Simmons]], [[students/InCider Rolls/Celenin of the Phostwood|Celenin of the Phostwood]], [[students/InCider Rolls/Fennel Bramblewick|Fennel Bramblewick]], [[students/InCider Rolls/Phin Phicer Frice|Phin Phicer Frice]] and [[students/InCider Rolls/Rowena Ithilbrook|Rowena Ithilbrook]]. The displaced wolf pack was destroyed at the den mouth, and Dietrich Hammerschlag's effects came home. Read their account in [[expeditions/session-reports/Field Report 002 - Cold Trails|Field Report 002 — Cold Trails]].*
