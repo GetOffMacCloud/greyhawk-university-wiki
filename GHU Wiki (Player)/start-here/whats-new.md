@@ -17,6 +17,7 @@ tags: [guide]
 - New: the [[students/Friday Night Field Trips/index|Friday Night Field Trips]] page, with every commission the Friday table has taken and its report.
 - Session reports now open with a Field Report banner.
 - The Ritterstadt and faculty portraits are redrawn as pen-and-ink engravings, to match the printed Field Reports.
+- New portrait: [[people/townsfolk/Vehlda Brett|Vehlda Brett]], with one of her mules.
 - New: [[start-here/joining-a-session|Joining a Session]], with how monthly sign-ups and teams work, both tables' play days, and when reports, jobs and Free Press issues go up.
 - New: this page, linked from the home page and [[start-here/index|Start Here]].
 
