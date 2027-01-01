@@ -24,4 +24,4 @@ Fifty or so, short and solid, weathered to the color of saddle leather, in a wax
 
 ## Known Connections
 
-Buys cider casks from [[gazetteer/ritterstadt/The McCockin Orchard|the McCockin Orchard]] on contract with Winifred Simmons, and furs from [[people/townsfolk/Detlef Fellmann]]. Karet holds her room at the Rest from one train to the next. She and [[people/townsfolk/Lotte Kesselring]] trade on the provisions Lotte keeps behind the bar at the Grey Wolf.
+Buys cider casks from [[gazetteer/ritterstadt/The McCockin Orchard|the McCockin Orchard]] on contract with Winifred Simmons, and furs from [[people/townsfolk/Detlef Fellmann]]. [[people/townsfolk/Karet|Karet]] holds her room at the Rest from one train to the next. She and [[people/townsfolk/Lotte Kesselring]] trade on the provisions Lotte keeps behind the bar at the Grey Wolf.

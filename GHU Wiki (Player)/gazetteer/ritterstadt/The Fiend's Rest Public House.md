@@ -8,9 +8,9 @@ tags:
 > [!info] The Fiend's Rest vs. the Grey Wolf
 > Ritterstadt has two houses, and they serve different crowds. The [[gazetteer/ritterstadt/The Grey Wolf|Grey Wolf]] is the old village inn: quiet, domestic, locals first, the place for peace, a fair price and news of the neighbors. The **Fiend's Rest** is the University-and-road house: louder and always changing, home to the Job Board, the commission back room, and the Questers, scholars and pack-merchants passing through on University business. Go here for commissions, strangers, and word off the road.
 
-**Karet** keeps the house. She pours, cooks, lets the rooms, and runs the board. She is observant, dry and unflappable, listening to every conversation in the room while seeming to hear none of them. She coined *"Sharkenbearnado"* on first hearing InCider Rolls' account of the aerial swarm, a term the University has [[library/student-papers/RQ-0001 — On the Aerial Persistence of an Anomalous Selachian Swarm Observed Above the Ritterstadt–Ochre Escarpment Road|formally deprecated]] and entirely failed to suppress.
+**[[people/townsfolk/Karet|Karet]]** keeps the house. She pours, cooks, lets the rooms, and runs the board. She is observant, dry and unflappable, listening to every conversation in the room while seeming to hear none of them. She coined *"Sharkenbearnado"* on first hearing InCider Rolls' account of the aerial swarm, a term the University has [[library/student-papers/RQ-0001 — On the Aerial Persistence of an Anomalous Selachian Swarm Observed Above the Ritterstadt–Ochre Escarpment Road|formally deprecated]] and entirely failed to suppress.
 
-> *"Everyone drinks here eventually. That's not a boast, it's geography."*
+> *"Everyone drinks here eventually. That's not a boast, it's geography."* (Karet)
 
 Pack-merchants on the Sepia route stay here when they're in town ([[people/townsfolk/Vehlda Brett|Mistress Vehlda Brett]] out of Verbobonc is a regular), which makes the Rest the hamlet's informal trading post as well as its tavern. On market days the room fills and the gossip runs hot.
 

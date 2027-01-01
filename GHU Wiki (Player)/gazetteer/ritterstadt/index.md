@@ -17,7 +17,7 @@ The hamlet is held by [[people/townsfolk/Ritter Konrad von Eisfeld|Ritter Konrad
 - [[gazetteer/ritterstadt/The Wachturm|The Wachturm]]: the old stone watchtower at the north edge of the hamlet, and its alarm bell
 - [[gazetteer/ritterstadt/St. Erika's Chapel|St. Erika's Chapel]]: Vater Sigmund's chapel, and the village records
 - [[gazetteer/ritterstadt/The Grey Wolf|The Grey Wolf]]: the old village inn, run by Lotte Kesselring
-- [[gazetteer/ritterstadt/The Fiend's Rest Public House|The Fiend's Rest Public House]]: the University-and-road house, run by Karet, with the Job Board and the Map Room
+- [[gazetteer/ritterstadt/The Fiend's Rest Public House|The Fiend's Rest Public House]]: the University-and-road house, run by [[people/townsfolk/Karet|Karet]], with the Job Board and the Map Room
 - [[gazetteer/ritterstadt/The Smithy|The Smithy]]: [[people/townsfolk/Brunhilde Hammerschlag|Bruni Hammerschlag]]'s village forge (expedition arms come from [[people/townsfolk/Hogar Irongrip|Hogar Irongrip]]'s University Forge)
 - [[gazetteer/ritterstadt/The Mill|The Mill]]: Old Hanz's waterwheel and the village grain store, half a mile east
 - [[gazetteer/ritterstadt/The Farmsteads|The Farmsteads]]: the eleven longhouses and the Big Barn, including [[gazetteer/ritterstadt/The Beckenhaus Farmstead|the Beckenhaus Farmstead]]

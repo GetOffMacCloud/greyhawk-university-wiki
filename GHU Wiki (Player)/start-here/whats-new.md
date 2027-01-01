@@ -9,6 +9,7 @@ tags: [guide]
 ## January 2027
 
 ### 1 January
+- New: [[people/townsfolk/Karet|Karet]], publican of the Fiend's Rest and Keeper of the Board.
 - New: [[gazetteer/ritterstadt/The Fiend's Rest Public House|The Fiend's Rest Public House]], home of the Job Board, and the pack-merchant [[people/townsfolk/Vehlda Brett|Vehlda Brett]].
 - The Ritterstadt Questers are now **InCider Rolls**. They play on the last two Tuesdays of each month.
 - New report: [[expeditions/session-reports/2026-11-27 - Toll for Ritterstadt (The First Toll)|Toll for Ritterstadt: The First Toll]], from 27 November.

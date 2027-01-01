@@ -25,6 +25,7 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 - [[people/townsfolk/Brunhilde Hammerschlag]] — village blacksmith, Hammerschlag Forge
 - [[people/townsfolk/Hogar Irongrip]] — Master of the Forge, the University Forge on Forge Row
 - [[people/townsfolk/Lotte Kesselring]] — innkeeper, The Grey Wolf
+- [[people/townsfolk/Karet]] — publican and Keeper of the Board, The Fiend's Rest
 - [[people/townsfolk/Detlef Fellmann]] — furrier & pelt buyer, The Drying Shed
 - [[people/townsfolk/Hanz Korngut]] — miller, Die Mühle am Bach
 - [[people/townsfolk/Vehlda Brett]] — pack-merchant out of Verbobonc, a regular at The Fiend's Rest
