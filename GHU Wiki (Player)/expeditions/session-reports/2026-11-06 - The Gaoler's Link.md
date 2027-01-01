@@ -10,6 +10,9 @@ session: SP-GQ01
 players: [Uriel Sonnenbrecht, Zephyrine Winzig, Sybil, Morana Thrym, Elric Embersmile, Felix Fleetfoot]
 ---
 
+> [!report] Field Report · 6 November 2026
+> A Brewfest burglary from the Archive's sealed stacks that turned into undoing the job before dawn.
+
 > [!infobox] The Gaoler's Link
 > | | |
 > |---|---|

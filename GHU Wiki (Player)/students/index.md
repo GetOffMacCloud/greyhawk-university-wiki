@@ -24,7 +24,7 @@ The Field Station's first party (formerly the Ritterstadt Questers), who play on
 
 ## Friday Night Field Trips
 
-The Friday table, a rotating roster of students who sign out from the Field Office for one commission at a time: the Gaoler's Link and both teams of the Pilgrims of the Hollow Bell so far. **24 students.**
+The Friday table, a rotating roster of students who sign out from the Field Office for one commission at a time: the Gaoler's Link and both teams of the Pilgrims of the Hollow Bell so far. **24 students.** See the [[students/Friday Night Field Trips/index|Friday Night Field Trips page]] for every commission and its report.
 
 | Student | People | Class | Level · Year | Major | Club |
 |:---|:---|:---|:---|:---|:---|

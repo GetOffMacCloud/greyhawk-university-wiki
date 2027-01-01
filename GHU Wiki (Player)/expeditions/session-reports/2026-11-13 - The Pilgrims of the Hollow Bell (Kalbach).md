@@ -10,6 +10,9 @@ session: SP-GA05
 players: [Elric Embersmile, Aeliana, Tu'ree, Henry McCoy, Vaelin Saelanth, Angus Thistlebottom IX]
 ---
 
+> [!report] Field Report · 13 November 2026
+> The first team followed the grey pilgrims to Kalbach, where the dead rose on the fifth night.
+
 > [!infobox] The Pilgrims of the Hollow Bell: Kalbach
 > | | |
 > |---|---|

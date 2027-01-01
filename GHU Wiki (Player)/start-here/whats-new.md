@@ -10,6 +10,10 @@ tags: [guide]
 
 ### 1 January
 - The Ritterstadt Questers are now **InCider Rolls**. They play on the last two Tuesdays of each month.
+- New report: [[expeditions/session-reports/2026-11-27 - Toll for Ritterstadt (The First Toll)|Toll for Ritterstadt: The First Toll]], from 27 November.
+- The [[expeditions/session-reports/2026-11-20 - The Pilgrims of the Hollow Bell (Hollen Ford)|Hollen Ford report]] gains the names of Grukka's three orcs and a new section, *Since We Got Back*.
+- New: the [[students/Friday Night Field Trips/index|Friday Night Field Trips]] page, with every commission the Friday table has taken and its report.
+- Session reports now open with a Field Report banner.
 - New: [[start-here/joining-a-session|Joining a Session]], with how monthly sign-ups and teams work, both tables' play days, and when reports, jobs and Free Press issues go up.
 - New: this page, linked from the home page and [[start-here/index|Start Here]].
 

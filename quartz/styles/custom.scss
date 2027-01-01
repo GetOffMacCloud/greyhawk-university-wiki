@@ -203,6 +203,78 @@ hr::after {
   }
 }
 
+// ── Session reports ─────────────────────────────────────────
+// Report banner: the home banner's map strip, smaller, with the crest at the
+// left. Use  > [!report] Field Report · <date>  then the one-line summary.
+.callout[data-callout="report"] {
+  --color: var(--dark);
+  --border: var(--tertiary);
+  --bg: transparent;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--tertiary);
+  border-top: 4px solid var(--secondary);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem 1.25rem 7rem;
+  margin: 0 0 1.5rem;
+  min-height: 5.5rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--light) 80%, transparent),
+      color-mix(in srgb, var(--light) 92%, transparent)
+    ),
+    url("/static/home-banner.jpg") center 35% / cover no-repeat;
+  &::before {
+    content: "";
+    position: absolute;
+    left: 1.25rem;
+    top: 50%;
+    width: 4.5rem;
+    height: 4.5rem;
+    transform: translateY(-50%);
+    background: url("/static/ghu-crest.png") center / contain no-repeat;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+  }
+  .callout-icon {
+    display: none;
+  }
+  .callout-title {
+    font-family: var(--headerFont);
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+  .callout-title-inner,
+  .callout-title-inner p {
+    font-size: 0.95rem;
+    font-style: normal;
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .callout-content {
+    min-width: 0;
+  }
+  .callout-content p {
+    overflow-wrap: break-word;
+    font-size: 1.1rem;
+    font-style: italic;
+    margin: 0.35rem 0 0;
+  }
+  @media all and (max-width: 640px) {
+    padding-left: 5rem;
+    &::before {
+      left: 0.9rem;
+      width: 3.25rem;
+      height: 3.25rem;
+    }
+  }
+}
+
 // Card grid: wrap callouts in <div class="home-grid"> … </div>
 .home-grid {
   display: grid;

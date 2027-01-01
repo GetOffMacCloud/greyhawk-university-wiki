@@ -12,7 +12,7 @@ Greyhawk University runs two tables. Both send students out from the Ritterstadt
 
 | Table | When it plays | Students |
 |:---|:---|:---|
-| **Friday Night Field Trips** | Every Friday night | A rotating roster that signs out from the Field Office for one commission at a time. See the [[students/index\|Student Ledger]]. |
+| **Friday Night Field Trips** | Every Friday night | A rotating roster that signs out from the Field Office for one commission at a time. See [[students/Friday Night Field Trips/index\|Friday Night Field Trips]]. |
 | **InCider Rolls** (formerly the Ritterstadt Questers) | The last two Tuesdays of each month | The Field Station's first party, who opened the Wachturm Arc. See the [[students/index\|Student Ledger]]. |
 
 ### The next Tuesday sessions
