@@ -7,6 +7,12 @@ export const sharedPageComponents: SharedLayout = {
   header: [],
   afterBody: [],
   footer: Component.Footer({
+    logo: {
+      src: "/static/sidebar-press-logo.png",
+      href: "https://rpgsidebar.com",
+      alt: "Sidebar Press",
+    },
+    copyright: "Greyhawk University wiki © 2026–2027 Sidebar Press. All rights reserved.",
     links: {
       "RPG Sidebar": "https://rpgsidebar.com",
     },

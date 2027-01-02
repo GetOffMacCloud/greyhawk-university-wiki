@@ -1,3 +1,15 @@
+# Greyhawk University Wiki
+
+The player wiki for Greyhawk University, built with [Quartz](https://quartz.jzhao.xyz/).
+
+## Copyright
+
+Everything in `GHU Wiki (Player)/` (the text, images, maps and handouts) is © 2026–2027 Sidebar Press. All rights reserved. It may not be copied, republished or sold without written permission. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
+
+The MIT license in [LICENSE.txt](LICENSE.txt) covers the Quartz software only, not the wiki content.
+
+---
+
 # Quartz v4
 
 > “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
