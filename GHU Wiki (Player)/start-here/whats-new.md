@@ -9,6 +9,7 @@ tags: [guide]
 ## January 2027
 
 ### 2 January
+- New: [[gazetteer/ritterstadt/Market Hill|Market Hill]], with the monthly market, the Needfest Fair and all eight of the hill's trades, and three of the people who run it: [[people/townsfolk/Mathilde Tauber|Mathilde Tauber]], [[people/townsfolk/Reinholt Tauber|Reinholt Tauber]] and [[people/townsfolk/Yusuf al-Rashad|Yusuf al-Rashad]], each with a portrait.
 - New: five Field Station buildings, each with an engraving: [[gazetteer/greyhawk-university/The Station House|the Station House]], [[gazetteer/greyhawk-university/The Archive|the Archive]], [[gazetteer/greyhawk-university/The Long Dormitory|the Long Dormitory]], [[gazetteer/greyhawk-university/The Infirmary|the Infirmary]] and [[gazetteer/greyhawk-university/The Drill Yard|the Drill Yard]]. They're listed on the [[gazetteer/greyhawk-university/index|Greyhawk University]] page.
 
 ### 1 January

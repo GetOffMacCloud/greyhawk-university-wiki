@@ -12,6 +12,7 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 - [[people/townsfolk/Vogt Ruprecht Ackermann]] — reeve, taxes, and records
 - [[people/townsfolk/Hauptmann Hildegard Stahlwulf]] — garrison commander, The Guardhouse
 - [[people/townsfolk/Ewald Wennerberg]] — garrison watch leader (fell on the northern pass, Flocktime 576)
+- [[people/townsfolk/Reinholt Tauber]] — Moot Speaker, and cooper on the Taubers' lane
 
 ## The University & the Consortium
 
@@ -29,6 +30,8 @@ Who's who in the hamlet — the faces you'll deal with between expeditions.
 - [[people/townsfolk/Detlef Fellmann]] — furrier & pelt buyer, The Drying Shed
 - [[people/townsfolk/Hanz Korngut]] — miller, Die Mühle am Bach
 - [[people/townsfolk/Vehlda Brett]] — pack-merchant out of Verbobonc, a regular at The Fiend's Rest
+- [[people/townsfolk/Mathilde Tauber]] — market-mistress, [[gazetteer/ritterstadt/Market Hill|Market Hill]]
+- [[people/townsfolk/Yusuf al-Rashad]] — cloth and salt merchant from Ket, the Stone Stall on Market Hill
 
 ## Faith & Folk
 
