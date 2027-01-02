@@ -8,6 +8,9 @@ tags: [guide]
 
 ## January 2027
 
+### 2 January
+- New: five Field Station buildings, each with an engraving: [[gazetteer/greyhawk-university/The Station House|the Station House]], [[gazetteer/greyhawk-university/The Archive|the Archive]], [[gazetteer/greyhawk-university/The Long Dormitory|the Long Dormitory]], [[gazetteer/greyhawk-university/The Infirmary|the Infirmary]] and [[gazetteer/greyhawk-university/The Drill Yard|the Drill Yard]]. They're listed on the [[gazetteer/greyhawk-university/index|Greyhawk University]] page.
+
 ### 1 January
 - New: [[people/townsfolk/Karet|Karet]], publican of the Fiend's Rest and Keeper of the Board.
 - New: [[gazetteer/ritterstadt/The Fiend's Rest Public House|The Fiend's Rest Public House]], home of the Job Board, and the pack-merchant [[people/townsfolk/Vehlda Brett|Vehlda Brett]].

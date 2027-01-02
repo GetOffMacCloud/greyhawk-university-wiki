@@ -27,12 +27,13 @@ When a page goes live, link it from its region's `index.md`, which currently nam
 
 - [ ] **Extracurricular Organizations**: review and publish (31 student pages link to it)
 - [ ] **Publications**: review and publish
-- [ ] **The Archive** and its reading room: create (vault: *The Archive*, *Player Records — The Archive*)
+- [x] **The Archive** and its reading room: create (vault: *The Archive*, *Player Records — The Archive*)
+- [x] **The Station House**, **the Long Dormitory**, **the Infirmary** and **the Drill Yard**: create (published 2 January 2027)
 - [ ] **The Landing**: create (vault: *The Landing*)
-- [ ] **The Registrar's counting-room**: create (vault: *Registrar Hedwig Ammerlin*)
+- [x] **The Registrar's counting-room**: create (vault: *Registrar Hedwig Ammerlin*; now a room of the Station House)
 - [ ] **The Requisition Office** and the Night Cupboard: create (no vault note yet)
 - [ ] **The refectory**: create (no vault note yet)
-- [ ] **The eight departments** (`factions/`, all drafts): review and publish, starting with 02, 03 and 06, which published pages already link to
+- [x] **The eight departments** (`factions/`, all drafts): review and publish, starting with 02, 03 and 06, which published pages already link to
 
 ## The Flanaess
 
